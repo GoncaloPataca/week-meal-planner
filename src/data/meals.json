@@ -1,2583 +1,4 @@
 {
-  "2026-11-30": [
-    {
-      "id": "breakfast-easy-crepe-recipe",
-      "label": "Morning",
-      "time": "08:00",
-      "title": "Super Easy Crêpes",
-      "servings": 2,
-      "cook": 35,
-      "tags": [
-        "breakfast",
-        "brunch",
-        "pudding",
-        "pancakes",
-        "veggie",
-        "nut-free",
-        "pescatarian",
-        "shellfish-free",
-        "allium-free",
-        "mob-co-uk"
-      ],
-      "ingredients": [
-        "100g Plain Flour",
-        "1Pinch Salt",
-        "1 Egg",
-        "300ml Whole Milk",
-        "Salted Butter",
-        "Caster Sugar",
-        "2 Lemon"
-      ],
-      "ingredientsParsed": [
-        {
-          "id": "plain-flour",
-          "amount": 100,
-          "unitId": "g"
-        },
-        {
-          "id": "salt",
-          "amount": 1,
-          "unitId": "pinch"
-        },
-        {
-          "id": "egg",
-          "amount": 1
-        },
-        {
-          "id": "whole-milk",
-          "amount": 300,
-          "unitId": "ml"
-        },
-        {
-          "id": "salted-butter",
-          "amount": null
-        },
-        {
-          "id": "caster-sugar",
-          "amount": null
-        },
-        {
-          "id": "lemon",
-          "amount": 2
-        }
-      ],
-      "steps": [
-        "recipe:easy-crepe-recipe:step:0",
-        "recipe:easy-crepe-recipe:step:1",
-        "recipe:easy-crepe-recipe:step:2",
-        "recipe:easy-crepe-recipe:step:3"
-      ],
-      "url": "https://www.mob.co.uk/recipes/easy-crepe-recipe",
-      "image": "https://files.mob-cdn.co.uk/recipes/2024/06/Crepes.jpg",
-      "calories": 300,
-      "protein": 11,
-      "carbs": 38,
-      "fat": 11
-    },
-    {
-      "id": "lunch-marry-me-halloumi-bowl",
-      "label": "Lunch",
-      "time": "13:00",
-      "title": "Marry Me Halloumi Bowl",
-      "servings": 4,
-      "cook": 30,
-      "tags": [
-        "lunch",
-        "dinner",
-        "salads",
-        "lunch-box",
-        "lunch-meal-prep-experiment",
-        "meal-prep",
-        "veggie",
-        "pescatarian",
-        "mob-co-uk"
-      ],
-      "ingredients": [
-        "500g Halloumi",
-        "200g Cherry Tomatoes",
-        "200g Bulgur Wheat",
-        "150g Sun-Dried Tomato",
-        "200g Greek Yoghurt",
-        "20g Fresh Basil",
-        "2tsp Smoked Paprika",
-        "1 Lemon",
-        "2tbsp Mixed Seeds",
-        "3tbsp Pomegranate Molasses",
-        "Olive Oil",
-        "Salt",
-        "Black Pepper"
-      ],
-      "ingredientsParsed": [
-        {
-          "id": "halloumi",
-          "amount": 500,
-          "unitId": "g"
-        },
-        {
-          "id": "cherry-tomatoes",
-          "amount": 200,
-          "unitId": "g"
-        },
-        {
-          "id": "bulgur-wheat",
-          "amount": 200,
-          "unitId": "g"
-        },
-        {
-          "id": "sun-dried-tomato",
-          "amount": 150,
-          "unitId": "g"
-        },
-        {
-          "id": "greek-yoghurt",
-          "amount": 200,
-          "unitId": "g"
-        },
-        {
-          "id": "fresh-basil",
-          "amount": 20,
-          "unitId": "g"
-        },
-        {
-          "id": "smoked-paprika",
-          "amount": 2,
-          "unitId": "tsp"
-        },
-        {
-          "id": "lemon",
-          "amount": 1
-        },
-        {
-          "id": "mixed-seeds",
-          "amount": 2,
-          "unitId": "tbsp"
-        },
-        {
-          "id": "pomegranate-molasses",
-          "amount": 3,
-          "unitId": "tbsp"
-        },
-        {
-          "id": "olive-oil",
-          "amount": null
-        },
-        {
-          "id": "salt",
-          "amount": null
-        },
-        {
-          "id": "black-pepper",
-          "amount": null
-        }
-      ],
-      "steps": [
-        "recipe:marry-me-halloumi-bowl:step:0",
-        "recipe:marry-me-halloumi-bowl:step:1",
-        "recipe:marry-me-halloumi-bowl:step:2",
-        "recipe:marry-me-halloumi-bowl:step:3",
-        "recipe:marry-me-halloumi-bowl:step:4",
-        "recipe:marry-me-halloumi-bowl:step:5"
-      ],
-      "url": "https://www.mob.co.uk/recipes/marry-me-halloumi-bowl",
-      "image": "https://files.mob-cdn.co.uk/recipes/2025/3/Lunch-Box-Marry-Me-Halloumi-Bowl.jpg",
-      "calories": 680,
-      "protein": 28,
-      "carbs": 52,
-      "fat": 38
-    },
-    {
-      "id": "dinner-keralan-inspired-prawn-curry",
-      "label": "Dinner",
-      "time": "20:00",
-      "title": "Kerala-Inspired Prawn Curry",
-      "servings": 4,
-      "cook": null,
-      "tags": [
-        "dinner",
-        "curry",
-        "audit",
-        "healthy",
-        "comfort",
-        "under-20-minutes",
-        "gluten-free",
-        "dairy-free",
-        "nut-free",
-        "pescatarian",
-        "egg-free",
-        "mob-co-uk"
-      ],
-      "ingredients": [
-        "2 Banana Shallot",
-        "30g Fresh Ginger",
-        "4Clove Garlic",
-        "1 Green Chilli",
-        "4 Tomato",
-        "1tsp Mustard Seeds",
-        "0.5tsp Fenugreek Seeds",
-        "15 Curry Leaf",
-        "1tsp Kashmiri Chilli Powder",
-        "1tsp Ground Turmeric",
-        "1tsp Ground Coriander",
-        "2tbsp Tamarind Paste",
-        "350g King Prawns",
-        "250g Basmati Rice",
-        "Coconut Oil",
-        "Salt",
-        "Black Pepper",
-        "1tsp Black Mustard Seed",
-        "10 Curry Leaf",
-        "15g Fresh Coriander"
-      ],
-      "ingredientsParsed": [
-        {
-          "id": "banana-shallot",
-          "amount": 2
-        },
-        {
-          "id": "fresh-ginger",
-          "amount": 30,
-          "unitId": "g"
-        },
-        {
-          "id": "clove-garlic",
-          "amount": 4
-        },
-        {
-          "id": "green-chilli",
-          "amount": 1
-        },
-        {
-          "id": "tomato",
-          "amount": 4
-        },
-        {
-          "id": "mustard-seeds",
-          "amount": 1,
-          "unitId": "tsp"
-        },
-        {
-          "id": "fenugreek-seeds",
-          "amount": 0.5,
-          "unitId": "tsp"
-        },
-        {
-          "id": "curry-leaf",
-          "amount": 15
-        },
-        {
-          "id": "kashmiri-chilli-powder",
-          "amount": 1,
-          "unitId": "tsp"
-        },
-        {
-          "id": "ground-turmeric",
-          "amount": 1,
-          "unitId": "tsp"
-        },
-        {
-          "id": "ground-coriander",
-          "amount": 1,
-          "unitId": "tsp"
-        },
-        {
-          "id": "tamarind-paste",
-          "amount": 2,
-          "unitId": "tbsp"
-        },
-        {
-          "id": "king-prawns",
-          "amount": 350,
-          "unitId": "g"
-        },
-        {
-          "id": "basmati-rice",
-          "amount": 250,
-          "unitId": "g"
-        },
-        {
-          "id": "coconut-oil",
-          "amount": null
-        },
-        {
-          "id": "salt",
-          "amount": null
-        },
-        {
-          "id": "black-pepper",
-          "amount": null
-        },
-        {
-          "id": "black-mustard-seed",
-          "amount": 1,
-          "unitId": "tsp"
-        },
-        {
-          "id": "curry-leaf",
-          "amount": 10
-        },
-        {
-          "id": "fresh-coriander",
-          "amount": 15,
-          "unitId": "g"
-        }
-      ],
-      "steps": [
-        "recipe:keralan-inspired-prawn-curry:step:0",
-        "recipe:keralan-inspired-prawn-curry:step:1",
-        "recipe:keralan-inspired-prawn-curry:step:2",
-        "recipe:keralan-inspired-prawn-curry:step:3",
-        "recipe:keralan-inspired-prawn-curry:step:4",
-        "recipe:keralan-inspired-prawn-curry:step:5",
-        "recipe:keralan-inspired-prawn-curry:step:6",
-        "recipe:keralan-inspired-prawn-curry:step:7",
-        "recipe:keralan-inspired-prawn-curry:step:8",
-        "recipe:keralan-inspired-prawn-curry:step:9"
-      ],
-      "url": "https://www.mob.co.uk/recipes/keralan-inspired-prawn-curry",
-      "image": "https://files.mob-cdn.co.uk/recipes/2026/01/KERALAN-INSPIRED-PRAWN-CURRY1221-7.jpg",
-      "calories": 420,
-      "protein": 30,
-      "carbs": 52,
-      "fat": 10
-    }
-  ],
-  "2026-12-01": [
-    {
-      "id": "breakfast-supergreen-matcha-smoothie-bowl",
-      "label": "Morning",
-      "time": "08:00",
-      "title": "Supergreen Matcha Smoothie Bowl",
-      "servings": 1,
-      "cook": 5,
-      "tags": [
-        "breakfast",
-        "brunch",
-        "drinks",
-        "smoothies",
-        "veggie",
-        "pescatarian",
-        "mob-co-uk"
-      ],
-      "ingredients": [
-        "100g Frozen Banana",
-        "75g Frozen Mango",
-        "75g Frozen Pineapple",
-        "30g Spinach",
-        "1tsp Matcha",
-        "30g Vanilla Protein Powder",
-        "40ml Almond Milk",
-        "150g Skyr Natural Yoghurt",
-        "1tsp Honey",
-        "10g Chia Seed",
-        "1 Kiwi",
-        "Strawberry",
-        "Desiccated Coconut",
-        "Granola"
-      ],
-      "ingredientsParsed": [
-        {
-          "id": "frozen-banana",
-          "amount": 100,
-          "unitId": "g"
-        },
-        {
-          "id": "frozen-mango",
-          "amount": 75,
-          "unitId": "g"
-        },
-        {
-          "id": "frozen-pineapple",
-          "amount": 75,
-          "unitId": "g"
-        },
-        {
-          "id": "spinach",
-          "amount": 30,
-          "unitId": "g"
-        },
-        {
-          "id": "matcha",
-          "amount": 1,
-          "unitId": "tsp"
-        },
-        {
-          "id": "vanilla-protein-powder",
-          "amount": 30,
-          "unitId": "g"
-        },
-        {
-          "id": "almond-milk",
-          "amount": 40,
-          "unitId": "ml"
-        },
-        {
-          "id": "skyr-natural-yoghurt",
-          "amount": 150,
-          "unitId": "g"
-        },
-        {
-          "id": "honey",
-          "amount": 1,
-          "unitId": "tsp"
-        },
-        {
-          "id": "chia-seed",
-          "amount": 10,
-          "unitId": "g"
-        },
-        {
-          "id": "kiwi",
-          "amount": 1
-        },
-        {
-          "id": "strawberry",
-          "amount": null
-        },
-        {
-          "id": "desiccated-coconut",
-          "amount": null
-        },
-        {
-          "id": "granola",
-          "amount": null
-        }
-      ],
-      "steps": [
-        "recipe:supergreen-matcha-smoothie-bowl:step:0",
-        "recipe:supergreen-matcha-smoothie-bowl:step:1"
-      ],
-      "url": "https://www.mob.co.uk/recipes/supergreen-matcha-smoothie-bowl",
-      "image": "https://files.mob-cdn.co.uk/recipes/2025/5/Supergreen-Matcha-Smoothie-Bowl.jpg",
-      "calories": 610,
-      "protein": 44,
-      "carbs": 86,
-      "fat": 10
-    },
-    {
-      "id": "lunch-lunch-box-harissa-chicken-traybake-with-herby-grains",
-      "label": "Lunch",
-      "time": "13:00",
-      "title": "Harissa Chicken Traybake with Herby Grains",
-      "servings": 2,
-      "cook": 30,
-      "tags": [
-        "lunch",
-        "dinner",
-        "lunch-box",
-        "meal-prep-experiment",
-        "healthy",
-        "meal-prep",
-        "mob-co-uk"
-      ],
-      "ingredients": [
-        "500g Boneless Skinless Chicken Thigh",
-        "2 White Onion",
-        "2Clove Garlic",
-        "2tbsp Harissa Paste",
-        "Olive Oil",
-        "Salt",
-        "Black Pepper",
-        "1 Courgette",
-        "250g Mixed Cooked Grains",
-        "0.5 Lemon",
-        "Olive Oil",
-        "Salt",
-        "Black Pepper",
-        "15g Fresh Dill",
-        "15g Fresh Flat Leaf Parsley",
-        "2tbsp Skyr Natural Yoghurt (to serve)"
-      ],
-      "ingredientsParsed": [
-        {
-          "id": "boneless-skinless-chicken-thigh",
-          "amount": 500,
-          "unitId": "g"
-        },
-        {
-          "id": "white-onion",
-          "amount": 2
-        },
-        {
-          "id": "clove-garlic",
-          "amount": 2
-        },
-        {
-          "id": "harissa-paste",
-          "amount": 2,
-          "unitId": "tbsp"
-        },
-        {
-          "id": "olive-oil",
-          "amount": null
-        },
-        {
-          "id": "salt",
-          "amount": null
-        },
-        {
-          "id": "black-pepper",
-          "amount": null
-        },
-        {
-          "id": "courgette",
-          "amount": 1
-        },
-        {
-          "id": "mixed-cooked-grains",
-          "amount": 250,
-          "unitId": "g"
-        },
-        {
-          "id": "lemon",
-          "amount": 0.5
-        },
-        {
-          "id": "olive-oil",
-          "amount": null
-        },
-        {
-          "id": "salt",
-          "amount": null
-        },
-        {
-          "id": "black-pepper",
-          "amount": null
-        },
-        {
-          "id": "fresh-dill",
-          "amount": 15,
-          "unitId": "g"
-        },
-        {
-          "id": "fresh-flat-leaf-parsley",
-          "amount": 15,
-          "unitId": "g"
-        },
-        {
-          "id": "skyr-natural-yoghurt",
-          "amount": 2,
-          "unitId": "tbsp",
-          "note": "to serve"
-        }
-      ],
-      "steps": [
-        "recipe:lunch-box-harissa-chicken-traybake-with-herby-grains:step:0",
-        "recipe:lunch-box-harissa-chicken-traybake-with-herby-grains:step:1",
-        "recipe:lunch-box-harissa-chicken-traybake-with-herby-grains:step:2",
-        "recipe:lunch-box-harissa-chicken-traybake-with-herby-grains:step:3",
-        "recipe:lunch-box-harissa-chicken-traybake-with-herby-grains:step:4",
-        "recipe:lunch-box-harissa-chicken-traybake-with-herby-grains:step:5",
-        "recipe:lunch-box-harissa-chicken-traybake-with-herby-grains:step:6",
-        "recipe:lunch-box-harissa-chicken-traybake-with-herby-grains:step:7"
-      ],
-      "url": "https://www.mob.co.uk/recipes/lunch-box-harissa-chicken-traybake-with-herby-grains",
-      "image": "https://files.mob-cdn.co.uk/recipes/2025/9/Lunch-Box-Harissa-Chicken-Traybake-with-Herby-Grains.jpg",
-      "calories": 580,
-      "protein": 50,
-      "carbs": 36,
-      "fat": 22
-    },
-    {
-      "id": "dinner-spiced-aubergine-lentil-stew-hummus-bowl",
-      "label": "Dinner",
-      "time": "20:00",
-      "title": "Spiced Aubergine & Lentil Stew Hummus Bowl",
-      "servings": 3,
-      "cook": 40,
-      "tags": [
-        "dinner",
-        "veggie-dishes",
-        "most-cooked",
-        "midweek",
-        "content-drop",
-        "healthy",
-        "vegan",
-        "veggie",
-        "dairy-free",
-        "nut-free",
-        "pescatarian",
-        "shellfish-free",
-        "egg-free",
-        "mob-co-uk"
-      ],
-      "ingredients": [
-        "1 Aubergine",
-        "250g Cooked Puy Lentils",
-        "250g Cherry Tomatoes",
-        "1 Red Onion",
-        "20g Fresh Ginger",
-        "1 Red Chilli",
-        "4Clove Garlic",
-        "1tsp Ground Cumin",
-        "1tsp Garam Masala",
-        "0.5tsp Smoked Paprika",
-        "1tsp Tomato Purée",
-        "1x 400g Can Plum Tomatoes",
-        "250g Hummus",
-        "2tbsp Tahini",
-        "1 Lemon",
-        "10g Fresh Coriander",
-        "Capers",
-        "3 Pitta"
-      ],
-      "ingredientsParsed": [
-        {
-          "id": "aubergine",
-          "amount": 1
-        },
-        {
-          "id": "cooked-puy-lentils",
-          "amount": 250,
-          "unitId": "g"
-        },
-        {
-          "id": "cherry-tomatoes",
-          "amount": 250,
-          "unitId": "g"
-        },
-        {
-          "id": "red-onion",
-          "amount": 1
-        },
-        {
-          "id": "fresh-ginger",
-          "amount": 20,
-          "unitId": "g"
-        },
-        {
-          "id": "red-chilli",
-          "amount": 1
-        },
-        {
-          "id": "clove-garlic",
-          "amount": 4
-        },
-        {
-          "id": "ground-cumin",
-          "amount": 1,
-          "unitId": "tsp"
-        },
-        {
-          "id": "garam-masala",
-          "amount": 1,
-          "unitId": "tsp"
-        },
-        {
-          "id": "smoked-paprika",
-          "amount": 0.5,
-          "unitId": "tsp"
-        },
-        {
-          "id": "tomato-pure",
-          "amount": 1,
-          "unitId": "tsp"
-        },
-        {
-          "id": "plum-tomatoes",
-          "amount": 400,
-          "unitId": "g"
-        },
-        {
-          "id": "hummus",
-          "amount": 250,
-          "unitId": "g"
-        },
-        {
-          "id": "tahini",
-          "amount": 2,
-          "unitId": "tbsp"
-        },
-        {
-          "id": "lemon",
-          "amount": 1
-        },
-        {
-          "id": "fresh-coriander",
-          "amount": 10,
-          "unitId": "g"
-        },
-        {
-          "id": "capers",
-          "amount": null
-        },
-        {
-          "id": "pitta",
-          "amount": 3
-        }
-      ],
-      "steps": [
-        "recipe:spiced-aubergine-lentil-stew-hummus-bowl:step:0",
-        "recipe:spiced-aubergine-lentil-stew-hummus-bowl:step:1",
-        "recipe:spiced-aubergine-lentil-stew-hummus-bowl:step:2",
-        "recipe:spiced-aubergine-lentil-stew-hummus-bowl:step:3",
-        "recipe:spiced-aubergine-lentil-stew-hummus-bowl:step:4",
-        "recipe:spiced-aubergine-lentil-stew-hummus-bowl:step:5",
-        "recipe:spiced-aubergine-lentil-stew-hummus-bowl:step:6"
-      ],
-      "url": "https://www.mob.co.uk/recipes/spiced-aubergine-lentil-stew-hummus-bowl",
-      "image": "https://files.mob-cdn.co.uk/recipes/2024/01/Spiced-Aubergine-Lentil-Stew-Hummus-Bowl.jpg",
-      "calories": 580,
-      "protein": 26,
-      "carbs": 72,
-      "fat": 18
-    }
-  ],
-  "2026-12-02": [
-    {
-      "id": "breakfast-cheesy-chorizo-brekkie-burritos",
-      "label": "Morning",
-      "time": "08:00",
-      "title": "Cheesy Chorizo Brekkie Burritos",
-      "servings": 8,
-      "cook": 45,
-      "tags": [
-        "breakfast",
-        "brunch",
-        "burritos",
-        "chorizo",
-        "meal-prep",
-        "batch-cook",
-        "batch-cooking",
-        "mob-co-uk"
-      ],
-      "ingredients": [
-        "2 Potato",
-        "350g Chorizo",
-        "125g Extra Mature Cheddar",
-        "12 Egg",
-        "30g Butter",
-        "470g Baby Spinach",
-        "100g Soft Cheese",
-        "2tsp Dried Oregano",
-        "8 Flour Tortilla",
-        "Olive Oil",
-        "Salt",
-        "Black Pepper",
-        "Hot Sauce (to serve)"
-      ],
-      "ingredientsParsed": [
-        {
-          "id": "potato",
-          "amount": 2
-        },
-        {
-          "id": "chorizo",
-          "amount": 350,
-          "unitId": "g"
-        },
-        {
-          "id": "extra-mature-cheddar",
-          "amount": 125,
-          "unitId": "g"
-        },
-        {
-          "id": "egg",
-          "amount": 12
-        },
-        {
-          "id": "butter",
-          "amount": 30,
-          "unitId": "g"
-        },
-        {
-          "id": "baby-spinach",
-          "amount": 470,
-          "unitId": "g"
-        },
-        {
-          "id": "soft-cheese",
-          "amount": 100,
-          "unitId": "g"
-        },
-        {
-          "id": "dried-oregano",
-          "amount": 2,
-          "unitId": "tsp"
-        },
-        {
-          "id": "flour-tortilla",
-          "amount": 8
-        },
-        {
-          "id": "olive-oil",
-          "amount": null
-        },
-        {
-          "id": "salt",
-          "amount": null
-        },
-        {
-          "id": "black-pepper",
-          "amount": null
-        },
-        {
-          "id": "hot-sauce",
-          "amount": null,
-          "note": "to serve"
-        }
-      ],
-      "steps": [
-        "recipe:cheesy-chorizo-brekkie-burritos:step:0",
-        "recipe:cheesy-chorizo-brekkie-burritos:step:1",
-        "recipe:cheesy-chorizo-brekkie-burritos:step:2",
-        "recipe:cheesy-chorizo-brekkie-burritos:step:3",
-        "recipe:cheesy-chorizo-brekkie-burritos:step:4",
-        "recipe:cheesy-chorizo-brekkie-burritos:step:5",
-        "recipe:cheesy-chorizo-brekkie-burritos:step:6",
-        "recipe:cheesy-chorizo-brekkie-burritos:step:7"
-      ],
-      "url": "https://www.mob.co.uk/recipes/cheesy-chorizo-brekkie-burritos",
-      "image": "https://files.mob-cdn.co.uk/recipes/2025/5/Cheesy-Chorizo-Breakfast-Burritos.jpg",
-      "calories": 610,
-      "protein": 32,
-      "carbs": 36,
-      "fat": 36
-    },
-    {
-      "id": "lunch-harissa-courgette-grain-salad",
-      "label": "Lunch",
-      "time": "13:00",
-      "title": "Harissa Courgette Grains with Tahini Dressing",
-      "servings": 4,
-      "cook": 11,
-      "tags": [
-        "lunch",
-        "sides",
-        "salads",
-        "healthy",
-        "speedy",
-        "actually-15-minutes",
-        "vegan",
-        "veggie",
-        "dairy-free",
-        "nut-free",
-        "pescatarian",
-        "shellfish-free",
-        "egg-free",
-        "mob-co-uk"
-      ],
-      "ingredients": [
-        "500g Courgette",
-        "1 Lemon",
-        "3 Garlic Clove",
-        "4tbsp Tahini",
-        "3tbsp Harissa Paste",
-        "750g Cooked Mixed Grains",
-        "50g Dill",
-        "Olive Oil",
-        "Salt",
-        "Black Pepper"
-      ],
-      "ingredientsParsed": [
-        {
-          "id": "courgette",
-          "amount": 500,
-          "unitId": "g"
-        },
-        {
-          "id": "lemon",
-          "amount": 1
-        },
-        {
-          "id": "garlic-clove",
-          "amount": 3
-        },
-        {
-          "id": "tahini",
-          "amount": 4,
-          "unitId": "tbsp"
-        },
-        {
-          "id": "harissa-paste",
-          "amount": 3,
-          "unitId": "tbsp"
-        },
-        {
-          "id": "cooked-mixed-grains",
-          "amount": 750,
-          "unitId": "g"
-        },
-        {
-          "id": "dill",
-          "amount": 50,
-          "unitId": "g"
-        },
-        {
-          "id": "olive-oil",
-          "amount": null
-        },
-        {
-          "id": "salt",
-          "amount": null
-        },
-        {
-          "id": "black-pepper",
-          "amount": null
-        }
-      ],
-      "steps": [
-        "recipe:harissa-courgette-grain-salad:step:0",
-        "recipe:harissa-courgette-grain-salad:step:1",
-        "recipe:harissa-courgette-grain-salad:step:2",
-        "recipe:harissa-courgette-grain-salad:step:3",
-        "recipe:harissa-courgette-grain-salad:step:4"
-      ],
-      "url": "https://www.mob.co.uk/recipes/harissa-courgette-grain-salad",
-      "image": "https://files.mob-cdn.co.uk/recipes/2023/06/Harissa-Courgette-Grain-Salad-With-Tahini-Dressing.jpg",
-      "calories": 460,
-      "protein": 14,
-      "carbs": 56,
-      "fat": 18
-    },
-    {
-      "id": "dinner-gnocchi-with-smashed-peas-lemon-parmesan",
-      "label": "Dinner",
-      "time": "20:00",
-      "title": "Gnocchi with Smashed Peas, Lemon & Parmesan",
-      "servings": 4,
-      "cook": null,
-      "tags": [
-        "dinner",
-        "pasta",
-        "gnocchi",
-        "most-cooked",
-        "speedy",
-        "summer",
-        "spring",
-        "under-30-minutes",
-        "mob-classic",
-        "veggie",
-        "pescatarian",
-        "mob-co-uk"
-      ],
-      "ingredients": [
-        "160g Frozen Pea",
-        "180g Asparagus",
-        "25g Basil",
-        "500g Gnocchi",
-        "3tbsp Crème Fraîche",
-        "80g Parmesan",
-        "2tbsp Unsalted Butter",
-        "Olive Oil",
-        "1 Lemon",
-        "Black Pepper",
-        "Salt"
-      ],
-      "ingredientsParsed": [
-        {
-          "id": "frozen-pea",
-          "amount": 160,
-          "unitId": "g"
-        },
-        {
-          "id": "asparagus",
-          "amount": 180,
-          "unitId": "g"
-        },
-        {
-          "id": "basil",
-          "amount": 25,
-          "unitId": "g"
-        },
-        {
-          "id": "gnocchi",
-          "amount": 500,
-          "unitId": "g"
-        },
-        {
-          "id": "crme-frache",
-          "amount": 3,
-          "unitId": "tbsp"
-        },
-        {
-          "id": "parmesan",
-          "amount": 80,
-          "unitId": "g"
-        },
-        {
-          "id": "unsalted-butter",
-          "amount": 2,
-          "unitId": "tbsp"
-        },
-        {
-          "id": "olive-oil",
-          "amount": null
-        },
-        {
-          "id": "lemon",
-          "amount": 1
-        },
-        {
-          "id": "black-pepper",
-          "amount": null
-        },
-        {
-          "id": "salt",
-          "amount": null
-        }
-      ],
-      "steps": [
-        "recipe:gnocchi-with-smashed-peas-lemon-parmesan:step:0",
-        "recipe:gnocchi-with-smashed-peas-lemon-parmesan:step:1",
-        "recipe:gnocchi-with-smashed-peas-lemon-parmesan:step:2",
-        "recipe:gnocchi-with-smashed-peas-lemon-parmesan:step:3",
-        "recipe:gnocchi-with-smashed-peas-lemon-parmesan:step:4",
-        "recipe:gnocchi-with-smashed-peas-lemon-parmesan:step:5",
-        "recipe:gnocchi-with-smashed-peas-lemon-parmesan:step:6",
-        "recipe:gnocchi-with-smashed-peas-lemon-parmesan:step:7",
-        "recipe:gnocchi-with-smashed-peas-lemon-parmesan:step:8",
-        "recipe:gnocchi-with-smashed-peas-lemon-parmesan:step:9",
-        "recipe:gnocchi-with-smashed-peas-lemon-parmesan:step:10",
-        "recipe:gnocchi-with-smashed-peas-lemon-parmesan:step:11"
-      ],
-      "url": "https://www.mob.co.uk/recipes/gnocchi-with-smashed-peas-lemon-parmesan",
-      "image": "https://files.mob-cdn.co.uk/recipes/2023/07/Gnocchi-With-Smashed-Peas.jpg",
-      "calories": 450,
-      "protein": 16,
-      "carbs": 54,
-      "fat": 18
-    }
-  ],
-  "2026-12-03": [
-    {
-      "id": "breakfast-kedgeree",
-      "label": "Morning",
-      "time": "08:00",
-      "title": "Kedgeree",
-      "servings": 4,
-      "cook": 40,
-      "tags": [
-        "breakfast",
-        "brunch",
-        "curry",
-        "rice",
-        "eggs",
-        "fish",
-        "pescatarian",
-        "mob-co-uk"
-      ],
-      "ingredients": [
-        "2 Egg",
-        "500g Undyed Smoked Haddock",
-        "200g Basmati Rice",
-        "1 Onion",
-        "4 Garlic Clove",
-        "15g Fresh Ginger",
-        "75g Butter",
-        "2tbsp Curry Powder",
-        "100g Frozen Pea",
-        "50g Fresh Coriander",
-        "1 Green Chilli",
-        "1 Lemon",
-        "Crispy Fried Onion (to serve)",
-        "Mango Chutney (to serve)",
-        "Lime Pickle (to serve)"
-      ],
-      "ingredientsParsed": [
-        {
-          "id": "egg",
-          "amount": 2
-        },
-        {
-          "id": "undyed-smoked-haddock",
-          "amount": 500,
-          "unitId": "g"
-        },
-        {
-          "id": "basmati-rice",
-          "amount": 200,
-          "unitId": "g"
-        },
-        {
-          "id": "onion",
-          "amount": 1
-        },
-        {
-          "id": "garlic-clove",
-          "amount": 4
-        },
-        {
-          "id": "fresh-ginger",
-          "amount": 15,
-          "unitId": "g"
-        },
-        {
-          "id": "butter",
-          "amount": 75,
-          "unitId": "g"
-        },
-        {
-          "id": "curry-powder",
-          "amount": 2,
-          "unitId": "tbsp"
-        },
-        {
-          "id": "frozen-pea",
-          "amount": 100,
-          "unitId": "g"
-        },
-        {
-          "id": "fresh-coriander",
-          "amount": 50,
-          "unitId": "g"
-        },
-        {
-          "id": "green-chilli",
-          "amount": 1
-        },
-        {
-          "id": "lemon",
-          "amount": 1
-        },
-        {
-          "id": "crispy-fried-onion",
-          "amount": null,
-          "note": "to serve"
-        },
-        {
-          "id": "mango-chutney",
-          "amount": null,
-          "note": "to serve"
-        },
-        {
-          "id": "lime-pickle",
-          "amount": null,
-          "note": "to serve"
-        }
-      ],
-      "steps": [
-        "recipe:kedgeree:step:0",
-        "recipe:kedgeree:step:1",
-        "recipe:kedgeree:step:2",
-        "recipe:kedgeree:step:3",
-        "recipe:kedgeree:step:4",
-        "recipe:kedgeree:step:5"
-      ],
-      "url": "https://www.mob.co.uk/recipes/kedgeree",
-      "image": "https://files.mob-cdn.co.uk/recipes/2024/10/Kedgeree.jpg",
-      "calories": 520,
-      "protein": 42,
-      "carbs": 42,
-      "fat": 20
-    },
-    {
-      "id": "lunch-blt-chicken-salad-meal-prep",
-      "label": "Lunch",
-      "time": "13:00",
-      "title": "BLT Chicken Salad",
-      "servings": 4,
-      "cook": 35,
-      "tags": [
-        "lunch",
-        "salads",
-        "chicken",
-        "lunch-box",
-        "lunch-box-salads",
-        "content-drop",
-        "healthy",
-        "meal-prep",
-        "summer",
-        "gluten-free",
-        "nut-free",
-        "shellfish-free",
-        "egg-free",
-        "mob-co-uk"
-      ],
-      "ingredients": [
-        "4 Chicken Breast",
-        "400g Cooked Quinoa",
-        "300g Kale",
-        "150g Tomato",
-        "15g Fresh Flat Leaf Parsley",
-        "100g Tomato",
-        "95g Bacon",
-        "2tbsp Olive Oil",
-        "Sherry Vinegar (to taste)",
-        "Salt",
-        "Black Pepper"
-      ],
-      "ingredientsParsed": [
-        {
-          "id": "chicken-breast",
-          "amount": 4
-        },
-        {
-          "id": "cooked-quinoa",
-          "amount": 400,
-          "unitId": "g"
-        },
-        {
-          "id": "kale",
-          "amount": 300,
-          "unitId": "g"
-        },
-        {
-          "id": "tomato",
-          "amount": 150,
-          "unitId": "g"
-        },
-        {
-          "id": "fresh-flat-leaf-parsley",
-          "amount": 15,
-          "unitId": "g"
-        },
-        {
-          "id": "tomato",
-          "amount": 100,
-          "unitId": "g"
-        },
-        {
-          "id": "bacon",
-          "amount": 95,
-          "unitId": "g"
-        },
-        {
-          "id": "olive-oil",
-          "amount": 2,
-          "unitId": "tbsp"
-        },
-        {
-          "id": "sherry-vinegar",
-          "amount": null,
-          "note": "to taste"
-        },
-        {
-          "id": "salt",
-          "amount": null
-        },
-        {
-          "id": "black-pepper",
-          "amount": null
-        }
-      ],
-      "steps": [
-        "recipe:blt-chicken-salad-meal-prep:step:0",
-        "recipe:blt-chicken-salad-meal-prep:step:1",
-        "recipe:blt-chicken-salad-meal-prep:step:2",
-        "recipe:blt-chicken-salad-meal-prep:step:3",
-        "recipe:blt-chicken-salad-meal-prep:step:4",
-        "recipe:blt-chicken-salad-meal-prep:step:5",
-        "recipe:blt-chicken-salad-meal-prep:step:6"
-      ],
-      "url": "https://www.mob.co.uk/recipes/blt-chicken-salad-meal-prep",
-      "image": "https://files.mob-cdn.co.uk/recipes/2025/10/BLT-Chicken-Salad-Meal-Prep.jpg",
-      "calories": 550,
-      "protein": 56,
-      "carbs": 27,
-      "fat": 19
-    },
-    {
-      "id": "dinner-sticky-sesame-chicken-meatballs",
-      "label": "Dinner",
-      "time": "20:00",
-      "title": "Sticky Sesame Chicken Meatballs",
-      "servings": 3,
-      "cook": 30,
-      "tags": [
-        "dinner",
-        "chicken",
-        "high-protein-dinners",
-        "under-30-minutes",
-        "mob-co-uk"
-      ],
-      "ingredients": [
-        "2 Garlic Clove",
-        "4 Spring Onion",
-        "30g Golden Breadcrumbs",
-        "1 Egg",
-        "1tsp Ground Ginger",
-        "0.5tsp Chilli Flakes",
-        "1tsp Soy Sauce",
-        "1tbsp Sesame Oil",
-        "500g Chicken Mince",
-        "40ml Soy Sauce",
-        "2tsp Dark Soy Sauce",
-        "1tsp Cornflour",
-        "40g Honey",
-        "1tbsp Rice Vinegar",
-        "2 Garlic Clove",
-        "1tbsp Sesame Seeds",
-        "2 Spring Onion",
-        "450g Cooked Rice (to serve)",
-        "1 Broccoli (to serve)"
-      ],
-      "ingredientsParsed": [
-        {
-          "id": "garlic-clove",
-          "amount": 2
-        },
-        {
-          "id": "spring-onion",
-          "amount": 4
-        },
-        {
-          "id": "golden-breadcrumbs",
-          "amount": 30,
-          "unitId": "g"
-        },
-        {
-          "id": "egg",
-          "amount": 1
-        },
-        {
-          "id": "ground-ginger",
-          "amount": 1,
-          "unitId": "tsp"
-        },
-        {
-          "id": "chilli-flakes",
-          "amount": 0.5,
-          "unitId": "tsp"
-        },
-        {
-          "id": "soy-sauce",
-          "amount": 1,
-          "unitId": "tsp"
-        },
-        {
-          "id": "sesame-oil",
-          "amount": 1,
-          "unitId": "tbsp"
-        },
-        {
-          "id": "chicken-mince",
-          "amount": 500,
-          "unitId": "g"
-        },
-        {
-          "id": "soy-sauce",
-          "amount": 40,
-          "unitId": "ml"
-        },
-        {
-          "id": "dark-soy-sauce",
-          "amount": 2,
-          "unitId": "tsp"
-        },
-        {
-          "id": "cornflour",
-          "amount": 1,
-          "unitId": "tsp"
-        },
-        {
-          "id": "honey",
-          "amount": 40,
-          "unitId": "g"
-        },
-        {
-          "id": "rice-vinegar",
-          "amount": 1,
-          "unitId": "tbsp"
-        },
-        {
-          "id": "garlic-clove",
-          "amount": 2
-        },
-        {
-          "id": "sesame-seeds",
-          "amount": 1,
-          "unitId": "tbsp"
-        },
-        {
-          "id": "spring-onion",
-          "amount": 2
-        },
-        {
-          "id": "cooked-rice",
-          "amount": 450,
-          "unitId": "g",
-          "note": "to serve"
-        },
-        {
-          "id": "broccoli",
-          "amount": 1,
-          "note": "to serve"
-        }
-      ],
-      "steps": [
-        "recipe:sticky-sesame-chicken-meatballs:step:0",
-        "recipe:sticky-sesame-chicken-meatballs:step:1",
-        "recipe:sticky-sesame-chicken-meatballs:step:2",
-        "recipe:sticky-sesame-chicken-meatballs:step:3",
-        "recipe:sticky-sesame-chicken-meatballs:step:4"
-      ],
-      "url": "https://www.mob.co.uk/recipes/sticky-sesame-chicken-meatballs",
-      "image": "https://files.mob-cdn.co.uk/recipes/2024/09/849A0414-1.jpg",
-      "calories": 560,
-      "protein": 40,
-      "carbs": 65,
-      "fat": 15
-    }
-  ],
-  "2026-12-04": [
-    {
-      "id": "breakfast-blueberry-almond-smoothie-bowl",
-      "label": "Morning",
-      "time": "08:00",
-      "title": "Blueberry & Almond Smoothie Bowl",
-      "servings": 1,
-      "cook": 10,
-      "tags": [
-        "breakfast",
-        "brunch",
-        "smoothies",
-        "veggie",
-        "pescatarian",
-        "mob-co-uk"
-      ],
-      "ingredients": [
-        "100g Frozen Blueberries",
-        "50g Frozen Blackberry",
-        "50g Frozen Banana",
-        "40ml Almond Milk",
-        "60g Skyr Natural Yoghurt",
-        "30g Vanilla Protein Powder",
-        "15g Almond Butter",
-        "10g Chia Seed",
-        "1 Lime",
-        "Fresh Berries",
-        "Granola",
-        "Flaked Almond",
-        "Almond Butter",
-        "Chia Seed"
-      ],
-      "ingredientsParsed": [
-        {
-          "id": "frozen-blueberries",
-          "amount": 100,
-          "unitId": "g"
-        },
-        {
-          "id": "frozen-blackberry",
-          "amount": 50,
-          "unitId": "g"
-        },
-        {
-          "id": "frozen-banana",
-          "amount": 50,
-          "unitId": "g"
-        },
-        {
-          "id": "almond-milk",
-          "amount": 40,
-          "unitId": "ml"
-        },
-        {
-          "id": "skyr-natural-yoghurt",
-          "amount": 60,
-          "unitId": "g"
-        },
-        {
-          "id": "vanilla-protein-powder",
-          "amount": 30,
-          "unitId": "g"
-        },
-        {
-          "id": "almond-butter",
-          "amount": 15,
-          "unitId": "g"
-        },
-        {
-          "id": "chia-seed",
-          "amount": 10,
-          "unitId": "g"
-        },
-        {
-          "id": "lime",
-          "amount": 1
-        },
-        {
-          "id": "fresh-berries",
-          "amount": null
-        },
-        {
-          "id": "granola",
-          "amount": null
-        },
-        {
-          "id": "flaked-almond",
-          "amount": null
-        },
-        {
-          "id": "almond-butter",
-          "amount": null
-        },
-        {
-          "id": "chia-seed",
-          "amount": null
-        }
-      ],
-      "steps": [
-        "recipe:blueberry-almond-smoothie-bowl:step:0",
-        "recipe:blueberry-almond-smoothie-bowl:step:1",
-        "recipe:blueberry-almond-smoothie-bowl:step:2"
-      ],
-      "url": "https://www.mob.co.uk/recipes/blueberry-almond-smoothie-bowl",
-      "image": "https://files.mob-cdn.co.uk/recipes/2025/5/Blueberry-Almond-Smoothie-Bowl.jpg",
-      "calories": 460,
-      "protein": 37,
-      "carbs": 42,
-      "fat": 12
-    },
-    {
-      "id": "lunch-warming-bean-and-veg-soup",
-      "label": "Lunch",
-      "time": "13:00",
-      "title": "Warming Veg & Bean Soup",
-      "servings": 4,
-      "cook": null,
-      "tags": [
-        "lunch",
-        "dinner",
-        "starter",
-        "soups",
-        "stews",
-        "beans",
-        "audit",
-        "wfh-lunch",
-        "vegan",
-        "veggie",
-        "gluten-free",
-        "dairy-free",
-        "nut-free",
-        "pescatarian",
-        "egg-free",
-        "mob-co-uk"
-      ],
-      "ingredients": [
-        "15g Porcini Mushroom",
-        "3 White Onion",
-        "120g Celery",
-        "1 Courgette",
-        "3 Carrot",
-        "2Sprig Rosemary",
-        "1tsp Dried Oregano",
-        "5Clove Garlic",
-        "1 Lemon",
-        "1tsp Chilli Flakes",
-        "2tsp Vegetable Bouillon Power",
-        "1x 570g Jar Drained Cannellini Beans",
-        "6 Vine Tomato",
-        "200g Chard",
-        "30g Basil",
-        "Black Pepper",
-        "Salt",
-        "Olive Oil"
-      ],
-      "ingredientsParsed": [
-        {
-          "id": "porcini-mushroom",
-          "amount": 15,
-          "unitId": "g"
-        },
-        {
-          "id": "white-onion",
-          "amount": 3
-        },
-        {
-          "id": "celery",
-          "amount": 120,
-          "unitId": "g"
-        },
-        {
-          "id": "courgette",
-          "amount": 1
-        },
-        {
-          "id": "carrot",
-          "amount": 3
-        },
-        {
-          "id": "rosemary",
-          "amount": 2,
-          "unitId": "sprig"
-        },
-        {
-          "id": "dried-oregano",
-          "amount": 1,
-          "unitId": "tsp"
-        },
-        {
-          "id": "clove-garlic",
-          "amount": 5
-        },
-        {
-          "id": "lemon",
-          "amount": 1
-        },
-        {
-          "id": "chilli-flakes",
-          "amount": 1,
-          "unitId": "tsp"
-        },
-        {
-          "id": "vegetable-bouillon-power",
-          "amount": 2,
-          "unitId": "tsp"
-        },
-        {
-          "id": "drained-cannellini-beans",
-          "amount": 570,
-          "unitId": "g"
-        },
-        {
-          "id": "vine-tomato",
-          "amount": 6
-        },
-        {
-          "id": "chard",
-          "amount": 200,
-          "unitId": "g"
-        },
-        {
-          "id": "basil",
-          "amount": 30,
-          "unitId": "g"
-        },
-        {
-          "id": "black-pepper",
-          "amount": null
-        },
-        {
-          "id": "salt",
-          "amount": null
-        },
-        {
-          "id": "olive-oil",
-          "amount": null
-        }
-      ],
-      "steps": [
-        "recipe:warming-bean-and-veg-soup:step:0",
-        "recipe:warming-bean-and-veg-soup:step:1",
-        "recipe:warming-bean-and-veg-soup:step:2",
-        "recipe:warming-bean-and-veg-soup:step:3",
-        "recipe:warming-bean-and-veg-soup:step:4",
-        "recipe:warming-bean-and-veg-soup:step:5",
-        "recipe:warming-bean-and-veg-soup:step:6",
-        "recipe:warming-bean-and-veg-soup:step:7"
-      ],
-      "url": "https://www.mob.co.uk/recipes/warming-bean-and-veg-soup",
-      "image": "https://files.mob-cdn.co.uk/recipes/2026/02/Warming-Veg-Bean-Soup.jpg",
-      "calories": 325,
-      "protein": 11,
-      "carbs": 48,
-      "fat": 8
-    },
-    {
-      "id": "dinner-10-minute-smoky-harissa-creamy-butter-beans",
-      "label": "Dinner",
-      "time": "20:00",
-      "title": "10-Minute Smoky Harissa Creamy Butter Beans",
-      "servings": 2,
-      "cook": 10,
-      "tags": [
-        "dinner",
-        "stews",
-        "veggie-dishes",
-        "beans",
-        "most-cooked",
-        "midweek",
-        "healthy",
-        "comfort",
-        "speedy",
-        "veganuary",
-        "winter",
-        "back-to-uni",
-        "batch-cook",
-        "batch-cooking",
-        "under-30-minutes",
-        "under-20-minutes",
-        "actually-15-minutes",
-        "vegan",
-        "veggie",
-        "dairy-free",
-        "pescatarian",
-        "shellfish-free",
-        "egg-free",
-        "mob-co-uk"
-      ],
-      "ingredients": [
-        "350g Cherry Tomatoes",
-        "2Clove Garlic",
-        "1.5tbsp Tomato Purée",
-        "1tbsp Harissa Paste",
-        ".5tbsp Smoked Paprika",
-        "2x 400g Can Butter Beans",
-        "1tbsp Vegan Cream Cheese",
-        "2Slice Crusty Bread",
-        "15g Fresh Parsley",
-        "2tbsp Tahini",
-        "2tbsp Flaked Almond"
-      ],
-      "ingredientsParsed": [
-        {
-          "id": "cherry-tomatoes",
-          "amount": 350,
-          "unitId": "g"
-        },
-        {
-          "id": "clove-garlic",
-          "amount": 2
-        },
-        {
-          "id": "tomato-pure",
-          "amount": 1.5,
-          "unitId": "tbsp"
-        },
-        {
-          "id": "harissa-paste",
-          "amount": 1,
-          "unitId": "tbsp"
-        },
-        {
-          "id": "smoked-paprika",
-          "amount": 0.5,
-          "unitId": "tbsp"
-        },
-        {
-          "id": "butter-beans",
-          "amount": 800,
-          "unitId": "g"
-        },
-        {
-          "id": "vegan-cream-cheese",
-          "amount": 1,
-          "unitId": "tbsp"
-        },
-        {
-          "id": "slice-crusty-bread",
-          "amount": 2
-        },
-        {
-          "id": "fresh-parsley",
-          "amount": 15,
-          "unitId": "g"
-        },
-        {
-          "id": "tahini",
-          "amount": 2,
-          "unitId": "tbsp"
-        },
-        {
-          "id": "flaked-almond",
-          "amount": 2,
-          "unitId": "tbsp"
-        }
-      ],
-      "steps": [
-        "recipe:10-minute-smoky-harissa-creamy-butter-beans:step:0",
-        "recipe:10-minute-smoky-harissa-creamy-butter-beans:step:1",
-        "recipe:10-minute-smoky-harissa-creamy-butter-beans:step:2",
-        "recipe:10-minute-smoky-harissa-creamy-butter-beans:step:3",
-        "recipe:10-minute-smoky-harissa-creamy-butter-beans:step:4"
-      ],
-      "url": "https://www.mob.co.uk/recipes/10-minute-smoky-harissa-creamy-butter-beans",
-      "image": "https://files.mob-cdn.co.uk/recipes/2025/1/10-Minute-Harissa-Beans.jpg",
-      "calories": 540,
-      "protein": 16,
-      "carbs": 60,
-      "fat": 18
-    }
-  ],
-  "2026-12-05": [
-    {
-      "id": "breakfast-cherry-bakewell-overnight-oats",
-      "label": "Morning",
-      "time": "08:00",
-      "title": "Cherry Bakewell Overnight Oats",
-      "servings": 4,
-      "cook": 20,
-      "tags": [
-        "breakfast",
-        "overnight-oats",
-        "meal-prep",
-        "veggie",
-        "pescatarian",
-        "mob-co-uk"
-      ],
-      "ingredients": [
-        "50g Flaked Almond",
-        "150g Jumbo Oat",
-        "150ml Semi-Skimmed Milk",
-        "200g Greek Yoghurt",
-        "1tsp Vanilla Extract",
-        "2tsp Almond Extract",
-        "2tbsp Protein Powder",
-        "3tbsp Almond Butter",
-        "3tbsp Maple Syrup",
-        "200g Pitted Frozen Cherries",
-        "Salt"
-      ],
-      "ingredientsParsed": [
-        {
-          "id": "flaked-almond",
-          "amount": 50,
-          "unitId": "g"
-        },
-        {
-          "id": "jumbo-oat",
-          "amount": 150,
-          "unitId": "g"
-        },
-        {
-          "id": "semi-skimmed-milk",
-          "amount": 150,
-          "unitId": "ml"
-        },
-        {
-          "id": "greek-yoghurt",
-          "amount": 200,
-          "unitId": "g"
-        },
-        {
-          "id": "vanilla-extract",
-          "amount": 1,
-          "unitId": "tsp"
-        },
-        {
-          "id": "almond-extract",
-          "amount": 2,
-          "unitId": "tsp"
-        },
-        {
-          "id": "protein-powder",
-          "amount": 2,
-          "unitId": "tbsp"
-        },
-        {
-          "id": "almond-butter",
-          "amount": 3,
-          "unitId": "tbsp"
-        },
-        {
-          "id": "maple-syrup",
-          "amount": 3,
-          "unitId": "tbsp"
-        },
-        {
-          "id": "pitted-frozen-cherries",
-          "amount": 200,
-          "unitId": "g"
-        },
-        {
-          "id": "salt",
-          "amount": null
-        }
-      ],
-      "steps": [
-        "recipe:cherry-bakewell-overnight-oats:step:0",
-        "recipe:cherry-bakewell-overnight-oats:step:1",
-        "recipe:cherry-bakewell-overnight-oats:step:2",
-        "recipe:cherry-bakewell-overnight-oats:step:3",
-        "recipe:cherry-bakewell-overnight-oats:step:4",
-        "recipe:cherry-bakewell-overnight-oats:step:5"
-      ],
-      "url": "https://www.mob.co.uk/recipes/cherry-bakewell-overnight-oats",
-      "image": "https://files.mob-cdn.co.uk/recipes/2025/4/Cherry-Bakewell-Overnight-Oats.jpg",
-      "calories": 420,
-      "protein": 17,
-      "carbs": 47,
-      "fat": 17
-    },
-    {
-      "id": "lunch-chicken-pesto-sun-dried-tomato-high-protein-smash",
-      "label": "Lunch",
-      "time": "13:00",
-      "title": "Chicken, Pesto & Sun-Dried Tomato High Protein Smash",
-      "servings": 2,
-      "cook": 10,
-      "tags": [
-        "lunch",
-        "dinner",
-        "chicken",
-        "meal-prep",
-        "wfh-lunch",
-        "actually-15-minutes",
-        "mob-co-uk"
-      ],
-      "ingredients": [
-        "300g Cooked Chicken",
-        "150g Cottage Cheese",
-        "60g Pesto",
-        "60g Sun-Dried Tomato",
-        "100g Cherry Tomatoes",
-        "20g Spinach",
-        "10g Fresh Basil",
-        "1 Spring Onion",
-        "2Slice Sourdough",
-        "Salt",
-        "Black Pepper"
-      ],
-      "ingredientsParsed": [
-        {
-          "id": "cooked-chicken",
-          "amount": 300,
-          "unitId": "g"
-        },
-        {
-          "id": "cottage-cheese",
-          "amount": 150,
-          "unitId": "g"
-        },
-        {
-          "id": "pesto",
-          "amount": 60,
-          "unitId": "g"
-        },
-        {
-          "id": "sun-dried-tomato",
-          "amount": 60,
-          "unitId": "g"
-        },
-        {
-          "id": "cherry-tomatoes",
-          "amount": 100,
-          "unitId": "g"
-        },
-        {
-          "id": "spinach",
-          "amount": 20,
-          "unitId": "g"
-        },
-        {
-          "id": "fresh-basil",
-          "amount": 10,
-          "unitId": "g"
-        },
-        {
-          "id": "spring-onion",
-          "amount": 1
-        },
-        {
-          "id": "slice-sourdough",
-          "amount": 2
-        },
-        {
-          "id": "salt",
-          "amount": null
-        },
-        {
-          "id": "black-pepper",
-          "amount": null
-        }
-      ],
-      "steps": [
-        "recipe:chicken-pesto-sun-dried-tomato-high-protein-smash:step:0",
-        "recipe:chicken-pesto-sun-dried-tomato-high-protein-smash:step:1",
-        "recipe:chicken-pesto-sun-dried-tomato-high-protein-smash:step:2"
-      ],
-      "url": "https://www.mob.co.uk/recipes/chicken-pesto-sun-dried-tomato-high-protein-smash",
-      "image": "https://files.mob-cdn.co.uk/recipes/2026/03/Chicken-Pesto-Sun-Dried-Tomato-High-Protein-Smash.jpg",
-      "calories": 590,
-      "protein": 46,
-      "carbs": 38,
-      "fat": 26
-    },
-    {
-      "id": "dinner-spicy-salmon-bowl-with-sesame-rice-soy-butter-spinach",
-      "label": "Dinner",
-      "time": "20:00",
-      "title": "Spicy Salmon Bowl with Sesame Rice & Soy Butter Spinach",
-      "servings": 4,
-      "cook": 25,
-      "tags": [
-        "dinner",
-        "seafood",
-        "fish",
-        "midweek",
-        "salmon",
-        "content-drop",
-        "healthy",
-        "comfort",
-        "speedy",
-        "spring",
-        "winter",
-        "batch-cook",
-        "batch-cooking",
-        "under-30-minutes",
-        "air-fryer",
-        "pescatarian",
-        "mob-co-uk"
-      ],
-      "ingredients": [
-        "500g Skinless Salmon Fillet",
-        "4 Spring Onion",
-        "4 Garlic Clove",
-        "3tbsp Miso Paste",
-        "3tbsp Sriracha",
-        "2tbsp Fish Sauce",
-        "2tbsp Honey",
-        "1tbsp Rice Wine Vinegar",
-        "200g Sushi Rice",
-        "250ml Water",
-        "1tsp Fine Salt",
-        "2tsp Sugar",
-        "1.5tbsp Rice Wine Vinegar",
-        "2Sheet Nori Seaweed",
-        "2tbsp Toasted Sesame Seeds",
-        "3 Garlic Clove",
-        "20g Butter",
-        "200g Spinach",
-        ".5tbsp Soy Sauce",
-        ".5 Lemon",
-        "Nori Seaweed (to serve)"
-      ],
-      "ingredientsParsed": [
-        {
-          "id": "skinless-salmon-fillet",
-          "amount": 500,
-          "unitId": "g"
-        },
-        {
-          "id": "spring-onion",
-          "amount": 4
-        },
-        {
-          "id": "garlic-clove",
-          "amount": 4
-        },
-        {
-          "id": "miso-paste",
-          "amount": 3,
-          "unitId": "tbsp"
-        },
-        {
-          "id": "sriracha",
-          "amount": 3,
-          "unitId": "tbsp"
-        },
-        {
-          "id": "fish-sauce",
-          "amount": 2,
-          "unitId": "tbsp"
-        },
-        {
-          "id": "honey",
-          "amount": 2,
-          "unitId": "tbsp"
-        },
-        {
-          "id": "rice-wine-vinegar",
-          "amount": 1,
-          "unitId": "tbsp"
-        },
-        {
-          "id": "sushi-rice",
-          "amount": 200,
-          "unitId": "g"
-        },
-        {
-          "id": "water",
-          "amount": 250,
-          "unitId": "ml"
-        },
-        {
-          "id": "fine-salt",
-          "amount": 1,
-          "unitId": "tsp"
-        },
-        {
-          "id": "sugar",
-          "amount": 2,
-          "unitId": "tsp"
-        },
-        {
-          "id": "rice-wine-vinegar",
-          "amount": 1.5,
-          "unitId": "tbsp"
-        },
-        {
-          "id": "sheet-nori-seaweed",
-          "amount": 2
-        },
-        {
-          "id": "toasted-sesame-seeds",
-          "amount": 2,
-          "unitId": "tbsp"
-        },
-        {
-          "id": "garlic-clove",
-          "amount": 3
-        },
-        {
-          "id": "butter",
-          "amount": 20,
-          "unitId": "g"
-        },
-        {
-          "id": "spinach",
-          "amount": 200,
-          "unitId": "g"
-        },
-        {
-          "id": "soy-sauce",
-          "amount": 0.5,
-          "unitId": "tbsp"
-        },
-        {
-          "id": "lemon",
-          "amount": 0.5
-        },
-        {
-          "id": "nori-seaweed",
-          "amount": null,
-          "note": "to serve"
-        }
-      ],
-      "steps": [
-        "recipe:spicy-salmon-bowl-with-sesame-rice-soy-butter-spinach:step:0",
-        "recipe:spicy-salmon-bowl-with-sesame-rice-soy-butter-spinach:step:1",
-        "recipe:spicy-salmon-bowl-with-sesame-rice-soy-butter-spinach:step:2",
-        "recipe:spicy-salmon-bowl-with-sesame-rice-soy-butter-spinach:step:3",
-        "recipe:spicy-salmon-bowl-with-sesame-rice-soy-butter-spinach:step:4",
-        "recipe:spicy-salmon-bowl-with-sesame-rice-soy-butter-spinach:step:5"
-      ],
-      "url": "https://www.mob.co.uk/recipes/spicy-salmon-bowl-with-sesame-rice-soy-butter-spinach",
-      "image": "https://files.mob-cdn.co.uk/recipes/2025/1/Spicy-Salmon-Bowl-with-Sesame-Rice-Soy-Butter-Spinach.jpg",
-      "calories": 560,
-      "protein": 46,
-      "carbs": 38,
-      "fat": 22
-    }
-  ],
-  "2026-12-06": [
-    {
-      "id": "breakfast-pork-belly-benedict-with-gochujang-hollandaise",
-      "label": "Morning",
-      "time": "08:00",
-      "title": "Pork Belly Benedict With Gochujang Hollandaise",
-      "servings": 4,
-      "cook": 60,
-      "tags": [
-        "breakfast",
-        "brunch",
-        "mob-co-uk"
-      ],
-      "ingredients": [
-        "100ml Rice Vinegar",
-        "100ml Water",
-        "2tsp Salt",
-        "2tsp Sugar",
-        "0.25 Cucumber",
-        "0.5 Apple",
-        "1 Green Chilli",
-        "2tbsp Teriyaki Sauce",
-        "1tbsp Dark Soy Sauce",
-        "1tbsp Lime Juice",
-        "1tsp Rice Vinegar",
-        "500g Pork Belly",
-        "2 Egg Yolk",
-        "2tsp Rice Vinegar",
-        "8tbsp Butter",
-        "2tbsp Gochujang",
-        "1tbsp Lime Juice",
-        "4 Egg",
-        "4 Crumpet",
-        "15g Fresh Coriander",
-        "3 Spring Onion",
-        "Sesame Seeds (to serve)"
-      ],
-      "ingredientsParsed": [
-        {
-          "id": "rice-vinegar",
-          "amount": 100,
-          "unitId": "ml"
-        },
-        {
-          "id": "water",
-          "amount": 100,
-          "unitId": "ml"
-        },
-        {
-          "id": "salt",
-          "amount": 2,
-          "unitId": "tsp"
-        },
-        {
-          "id": "sugar",
-          "amount": 2,
-          "unitId": "tsp"
-        },
-        {
-          "id": "cucumber",
-          "amount": 0.25
-        },
-        {
-          "id": "apple",
-          "amount": 0.5
-        },
-        {
-          "id": "green-chilli",
-          "amount": 1
-        },
-        {
-          "id": "teriyaki-sauce",
-          "amount": 2,
-          "unitId": "tbsp"
-        },
-        {
-          "id": "dark-soy-sauce",
-          "amount": 1,
-          "unitId": "tbsp"
-        },
-        {
-          "id": "lime-juice",
-          "amount": 1,
-          "unitId": "tbsp"
-        },
-        {
-          "id": "rice-vinegar",
-          "amount": 1,
-          "unitId": "tsp"
-        },
-        {
-          "id": "pork-belly",
-          "amount": 500,
-          "unitId": "g"
-        },
-        {
-          "id": "egg-yolk",
-          "amount": 2
-        },
-        {
-          "id": "rice-vinegar",
-          "amount": 2,
-          "unitId": "tsp"
-        },
-        {
-          "id": "butter",
-          "amount": 8,
-          "unitId": "tbsp"
-        },
-        {
-          "id": "gochujang",
-          "amount": 2,
-          "unitId": "tbsp"
-        },
-        {
-          "id": "lime-juice",
-          "amount": 1,
-          "unitId": "tbsp"
-        },
-        {
-          "id": "egg",
-          "amount": 4
-        },
-        {
-          "id": "crumpet",
-          "amount": 4
-        },
-        {
-          "id": "fresh-coriander",
-          "amount": 15,
-          "unitId": "g"
-        },
-        {
-          "id": "spring-onion",
-          "amount": 3
-        },
-        {
-          "id": "sesame-seeds",
-          "amount": null,
-          "note": "to serve"
-        }
-      ],
-      "steps": [
-        "recipe:pork-belly-benedict-with-gochujang-hollandaise:step:0",
-        "recipe:pork-belly-benedict-with-gochujang-hollandaise:step:1",
-        "recipe:pork-belly-benedict-with-gochujang-hollandaise:step:2",
-        "recipe:pork-belly-benedict-with-gochujang-hollandaise:step:3",
-        "recipe:pork-belly-benedict-with-gochujang-hollandaise:step:4",
-        "recipe:pork-belly-benedict-with-gochujang-hollandaise:step:5",
-        "recipe:pork-belly-benedict-with-gochujang-hollandaise:step:6",
-        "recipe:pork-belly-benedict-with-gochujang-hollandaise:step:7",
-        "recipe:pork-belly-benedict-with-gochujang-hollandaise:step:8",
-        "recipe:pork-belly-benedict-with-gochujang-hollandaise:step:9",
-        "recipe:pork-belly-benedict-with-gochujang-hollandaise:step:10"
-      ],
-      "url": "https://www.mob.co.uk/recipes/pork-belly-benedict-with-gochujang-hollandaise",
-      "image": "https://files.mob-cdn.co.uk/recipes/2024/02/Pork-belly-Benedict.jpg",
-      "calories": 760,
-      "protein": 36,
-      "carbs": 32,
-      "fat": 52
-    },
-    {
-      "id": "lunch-miso-glazed-chicken-with-sweet-potato-edamame-2",
-      "label": "Lunch",
-      "time": "13:00",
-      "title": "Miso-Glazed Chicken with Sweet Potato & Edamame",
-      "servings": 2,
-      "cook": 30,
-      "tags": [
-        "lunch",
-        "salads",
-        "chicken",
-        "lunch-box",
-        "content-drop",
-        "healthy",
-        "meal-prep",
-        "dairy-free",
-        "nut-free",
-        "shellfish-free",
-        "egg-free",
-        "mob-co-uk"
-      ],
-      "ingredients": [
-        "1Clove Garlic",
-        "2tbsp White Miso",
-        "1tbsp Light Soy Sauce",
-        "2tsp Honey",
-        "1tbsp Crispy Chilli Oil",
-        "300g Chicken Breast",
-        "300g Sweet Potato",
-        "160g Tenderstem Broccoli",
-        "100g Frozen Shelled Edamame",
-        "5g Fresh Mint",
-        "1tsp Sesame Seeds",
-        "Olive Oil",
-        "Salt",
-        "Black Pepper"
-      ],
-      "ingredientsParsed": [
-        {
-          "id": "clove-garlic",
-          "amount": 1
-        },
-        {
-          "id": "white-miso",
-          "amount": 2,
-          "unitId": "tbsp"
-        },
-        {
-          "id": "light-soy-sauce",
-          "amount": 1,
-          "unitId": "tbsp"
-        },
-        {
-          "id": "honey",
-          "amount": 2,
-          "unitId": "tsp"
-        },
-        {
-          "id": "crispy-chilli-oil",
-          "amount": 1,
-          "unitId": "tbsp"
-        },
-        {
-          "id": "chicken-breast",
-          "amount": 300,
-          "unitId": "g"
-        },
-        {
-          "id": "sweet-potato",
-          "amount": 300,
-          "unitId": "g"
-        },
-        {
-          "id": "tenderstem-broccoli",
-          "amount": 160,
-          "unitId": "g"
-        },
-        {
-          "id": "frozen-shelled-edamame",
-          "amount": 100,
-          "unitId": "g"
-        },
-        {
-          "id": "fresh-mint",
-          "amount": 5,
-          "unitId": "g"
-        },
-        {
-          "id": "sesame-seeds",
-          "amount": 1,
-          "unitId": "tsp"
-        },
-        {
-          "id": "olive-oil",
-          "amount": null
-        },
-        {
-          "id": "salt",
-          "amount": null
-        },
-        {
-          "id": "black-pepper",
-          "amount": null
-        }
-      ],
-      "steps": [
-        "recipe:miso-glazed-chicken-with-sweet-potato-edamame-2:step:0",
-        "recipe:miso-glazed-chicken-with-sweet-potato-edamame-2:step:1",
-        "recipe:miso-glazed-chicken-with-sweet-potato-edamame-2:step:2",
-        "recipe:miso-glazed-chicken-with-sweet-potato-edamame-2:step:3",
-        "recipe:miso-glazed-chicken-with-sweet-potato-edamame-2:step:4",
-        "recipe:miso-glazed-chicken-with-sweet-potato-edamame-2:step:5",
-        "recipe:miso-glazed-chicken-with-sweet-potato-edamame-2:step:6"
-      ],
-      "url": "https://www.mob.co.uk/recipes/miso-glazed-chicken-with-sweet-potato-edamame-2",
-      "image": "https://files.mob-cdn.co.uk/recipes/2025/10/Miso-Glazed-Chicken-with-Sweet-Potato-Edamame-MP.jpg",
-      "calories": 490,
-      "protein": 46,
-      "carbs": 42,
-      "fat": 14
-    },
-    {
-      "id": "dinner-sticky-beef-mince-brothy-rice",
-      "label": "Dinner",
-      "time": "20:00",
-      "title": "Sticky Beef Mince Brothy Rice",
-      "servings": 4,
-      "cook": 25,
-      "tags": [
-        "dinner",
-        "mince",
-        "under-30-minutes",
-        "gluten-free",
-        "dairy-free",
-        "egg-free",
-        "mob-co-uk"
-      ],
-      "ingredients": [
-        "700ml Beef Stock",
-        "10g Fresh Ginger",
-        "1 Star Anise",
-        "4 Cardamom Pod",
-        "500g Beef Mince",
-        "2tbsp Oyster Sauce",
-        "1.5tbsp Sugar",
-        "2tbsp Sriracha",
-        "40ml Beef Stock",
-        "2tbsp Soy Sauce",
-        "2tbsp Rice Vinegar",
-        "2tbsp Butter",
-        "Olive Oil",
-        "Black Pepper",
-        "Salt",
-        "2x 250g Pouch Microwave Rice",
-        "1 Brown Onion",
-        "15g Coriander",
-        "1 Red Chilli",
-        "2 Lime",
-        "Fish Sauce (to taste)"
-      ],
-      "ingredientsParsed": [
-        {
-          "id": "beef-stock",
-          "amount": 700,
-          "unitId": "ml"
-        },
-        {
-          "id": "fresh-ginger",
-          "amount": 10,
-          "unitId": "g"
-        },
-        {
-          "id": "star-anise",
-          "amount": 1
-        },
-        {
-          "id": "cardamom-pod",
-          "amount": 4
-        },
-        {
-          "id": "beef-mince",
-          "amount": 500,
-          "unitId": "g"
-        },
-        {
-          "id": "oyster-sauce",
-          "amount": 2,
-          "unitId": "tbsp"
-        },
-        {
-          "id": "sugar",
-          "amount": 1.5,
-          "unitId": "tbsp"
-        },
-        {
-          "id": "sriracha",
-          "amount": 2,
-          "unitId": "tbsp"
-        },
-        {
-          "id": "beef-stock",
-          "amount": 40,
-          "unitId": "ml"
-        },
-        {
-          "id": "soy-sauce",
-          "amount": 2,
-          "unitId": "tbsp"
-        },
-        {
-          "id": "rice-vinegar",
-          "amount": 2,
-          "unitId": "tbsp"
-        },
-        {
-          "id": "butter",
-          "amount": 2,
-          "unitId": "tbsp"
-        },
-        {
-          "id": "olive-oil",
-          "amount": null
-        },
-        {
-          "id": "black-pepper",
-          "amount": null
-        },
-        {
-          "id": "salt",
-          "amount": null
-        },
-        {
-          "id": "microwave-rice",
-          "amount": 500,
-          "unitId": "g"
-        },
-        {
-          "id": "brown-onion",
-          "amount": 1
-        },
-        {
-          "id": "coriander",
-          "amount": 15,
-          "unitId": "g"
-        },
-        {
-          "id": "red-chilli",
-          "amount": 1
-        },
-        {
-          "id": "lime",
-          "amount": 2
-        },
-        {
-          "id": "fish-sauce",
-          "amount": null,
-          "note": "to taste"
-        }
-      ],
-      "steps": [
-        "recipe:sticky-beef-mince-brothy-rice:step:0",
-        "recipe:sticky-beef-mince-brothy-rice:step:1",
-        "recipe:sticky-beef-mince-brothy-rice:step:2",
-        "recipe:sticky-beef-mince-brothy-rice:step:3",
-        "recipe:sticky-beef-mince-brothy-rice:step:4",
-        "recipe:sticky-beef-mince-brothy-rice:step:5"
-      ],
-      "url": "https://www.mob.co.uk/recipes/sticky-beef-mince-brothy-rice",
-      "image": "https://files.mob-cdn.co.uk/recipes/2026/01/STICKY-BEEF-MINCE-AND-RICE0901-1.jpg",
-      "calories": 570,
-      "protein": 34,
-      "carbs": 52,
-      "fat": 24
-    }
-  ],
   "2026-12-07": [
     {
       "id": "breakfast-rolled-eggs-breakfast-wrap",
@@ -12035,6 +9456,2417 @@
       "protein": 18,
       "carbs": 26,
       "fat": 34
+    }
+  ],
+  "2027-01-04": [
+    {
+      "id": "breakfast-tropical-sunshine-smoothie-bowl",
+      "label": "Morning",
+      "time": "08:00",
+      "title": "Tropical Sunshine Smoothie Bowl",
+      "servings": 1,
+      "cook": 10,
+      "tags": [
+        "breakfast",
+        "brunch",
+        "smoothies",
+        "healthy",
+        "veggie",
+        "pescatarian",
+        "mob-co-uk"
+      ],
+      "ingredients": [
+        "50g Frozen Mango",
+        "100g Frozen Pineapple",
+        "50g Frozen Banana",
+        "40ml Coconut Milk",
+        "60g Skyr Natural Yoghurt",
+        "1 Lime",
+        "0.25tsp Ground Turmeric",
+        "5g Fresh Ginger",
+        "30g Vanilla Protein Powder",
+        "Banana",
+        "Toasted Coconut Flake",
+        "Granola",
+        "Chia Seed",
+        "Crushed Frozen Raspberries",
+        "Almond Butter"
+      ],
+      "ingredientsParsed": [
+        {
+          "id": "frozen-mango",
+          "amount": 50,
+          "unitId": "g"
+        },
+        {
+          "id": "frozen-pineapple",
+          "amount": 100,
+          "unitId": "g"
+        },
+        {
+          "id": "frozen-banana",
+          "amount": 50,
+          "unitId": "g"
+        },
+        {
+          "id": "coconut-milk",
+          "amount": 40,
+          "unitId": "ml"
+        },
+        {
+          "id": "skyr-natural-yoghurt",
+          "amount": 60,
+          "unitId": "g"
+        },
+        {
+          "id": "lime",
+          "amount": 1
+        },
+        {
+          "id": "ground-turmeric",
+          "amount": 0.25,
+          "unitId": "tsp"
+        },
+        {
+          "id": "fresh-ginger",
+          "amount": 5,
+          "unitId": "g"
+        },
+        {
+          "id": "vanilla-protein-powder",
+          "amount": 30,
+          "unitId": "g"
+        },
+        {
+          "id": "banana",
+          "amount": null
+        },
+        {
+          "id": "toasted-coconut-flake",
+          "amount": null
+        },
+        {
+          "id": "granola",
+          "amount": null
+        },
+        {
+          "id": "chia-seed",
+          "amount": null
+        },
+        {
+          "id": "crushed-frozen-raspberries",
+          "amount": null
+        },
+        {
+          "id": "almond-butter",
+          "amount": null
+        }
+      ],
+      "steps": [
+        "recipe:tropical-sunshine-smoothie-bowl:step:0",
+        "recipe:tropical-sunshine-smoothie-bowl:step:1",
+        "recipe:tropical-sunshine-smoothie-bowl:step:2"
+      ],
+      "url": "https://www.mob.co.uk/recipes/tropical-sunshine-smoothie-bowl",
+      "image": "https://files.mob-cdn.co.uk/recipes/2025/5/Tropical-Sunshine-Smoothie-Bowl.jpg",
+      "calories": 580,
+      "protein": 29,
+      "carbs": 68,
+      "fat": 16
+    },
+    {
+      "id": "lunch-sticky-mango-paneer-kebabs",
+      "label": "Lunch",
+      "time": "13:00",
+      "title": "Sticky Mango Paneer Kebabs",
+      "servings": 4,
+      "cook": null,
+      "tags": [
+        "lunch",
+        "dinner",
+        "sandwiches",
+        "wraps",
+        "most-cooked",
+        "midweek",
+        "fakeaway",
+        "summer",
+        "barbecue",
+        "mob-classic",
+        "veggie",
+        "nut-free",
+        "pescatarian",
+        "shellfish-free",
+        "egg-free",
+        "mob-co-uk"
+      ],
+      "ingredients": [
+        "500g Paneer",
+        "15g Fresh Ginger",
+        "4Clove Garlic Clove",
+        "1tsp Ground Cumin",
+        "0.5tsp Chilli Powder",
+        "0.5tsp Ground Turmeric",
+        "1tbsp Tomato Purée",
+        "3tbsp Vegetable Oil",
+        "3tbsp Mango Chutney",
+        "1 Red Onion",
+        "2tbsp Curry Powder",
+        "1 Lime",
+        "250g Yoghurt",
+        "4 Naan",
+        "15g Fresh Coriander",
+        "2 Red Chilli",
+        "Vegetable Oil"
+      ],
+      "ingredientsParsed": [
+        {
+          "id": "paneer",
+          "amount": 500,
+          "unitId": "g"
+        },
+        {
+          "id": "fresh-ginger",
+          "amount": 15,
+          "unitId": "g"
+        },
+        {
+          "id": "clove-garlic-clove",
+          "amount": 4
+        },
+        {
+          "id": "ground-cumin",
+          "amount": 1,
+          "unitId": "tsp"
+        },
+        {
+          "id": "chilli-powder",
+          "amount": 0.5,
+          "unitId": "tsp"
+        },
+        {
+          "id": "ground-turmeric",
+          "amount": 0.5,
+          "unitId": "tsp"
+        },
+        {
+          "id": "tomato-pure",
+          "amount": 1,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "vegetable-oil",
+          "amount": 3,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "mango-chutney",
+          "amount": 3,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "red-onion",
+          "amount": 1
+        },
+        {
+          "id": "curry-powder",
+          "amount": 2,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "lime",
+          "amount": 1
+        },
+        {
+          "id": "yoghurt",
+          "amount": 250,
+          "unitId": "g"
+        },
+        {
+          "id": "naan",
+          "amount": 4
+        },
+        {
+          "id": "fresh-coriander",
+          "amount": 15,
+          "unitId": "g"
+        },
+        {
+          "id": "red-chilli",
+          "amount": 2
+        },
+        {
+          "id": "vegetable-oil",
+          "amount": null
+        }
+      ],
+      "steps": [
+        "recipe:sticky-mango-paneer-kebabs:step:0",
+        "recipe:sticky-mango-paneer-kebabs:step:1",
+        "recipe:sticky-mango-paneer-kebabs:step:2",
+        "recipe:sticky-mango-paneer-kebabs:step:3",
+        "recipe:sticky-mango-paneer-kebabs:step:4",
+        "recipe:sticky-mango-paneer-kebabs:step:5",
+        "recipe:sticky-mango-paneer-kebabs:step:6",
+        "recipe:sticky-mango-paneer-kebabs:step:7",
+        "recipe:sticky-mango-paneer-kebabs:step:8"
+      ],
+      "url": "https://www.mob.co.uk/recipes/sticky-mango-paneer-kebabs",
+      "image": "https://files.mob-cdn.co.uk/recipes/2025/1/Sticky-Mango-Paneer-Kebabs.jpg",
+      "calories": 780,
+      "protein": 36,
+      "carbs": 68,
+      "fat": 38
+    },
+    {
+      "id": "dinner-sticky-beef-mince-brothy-rice",
+      "label": "Dinner",
+      "time": "20:00",
+      "title": "Sticky Beef Mince Brothy Rice",
+      "servings": 4,
+      "cook": 25,
+      "tags": [
+        "dinner",
+        "mince",
+        "under-30-minutes",
+        "gluten-free",
+        "dairy-free",
+        "egg-free",
+        "mob-co-uk"
+      ],
+      "ingredients": [
+        "700ml Beef Stock",
+        "10g Fresh Ginger",
+        "1 Star Anise",
+        "4 Cardamom Pod",
+        "500g Beef Mince",
+        "2tbsp Oyster Sauce",
+        "1.5tbsp Sugar",
+        "2tbsp Sriracha",
+        "40ml Beef Stock",
+        "2tbsp Soy Sauce",
+        "2tbsp Rice Vinegar",
+        "2tbsp Butter",
+        "Olive Oil",
+        "Black Pepper",
+        "Salt",
+        "2x 250g Pouch Microwave Rice",
+        "1 Brown Onion",
+        "15g Coriander",
+        "1 Red Chilli",
+        "2 Lime",
+        "Fish Sauce (to taste)"
+      ],
+      "ingredientsParsed": [
+        {
+          "id": "beef-stock",
+          "amount": 700,
+          "unitId": "ml"
+        },
+        {
+          "id": "fresh-ginger",
+          "amount": 10,
+          "unitId": "g"
+        },
+        {
+          "id": "star-anise",
+          "amount": 1
+        },
+        {
+          "id": "cardamom-pod",
+          "amount": 4
+        },
+        {
+          "id": "beef-mince",
+          "amount": 500,
+          "unitId": "g"
+        },
+        {
+          "id": "oyster-sauce",
+          "amount": 2,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "sugar",
+          "amount": 1.5,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "sriracha",
+          "amount": 2,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "beef-stock",
+          "amount": 40,
+          "unitId": "ml"
+        },
+        {
+          "id": "soy-sauce",
+          "amount": 2,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "rice-vinegar",
+          "amount": 2,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "butter",
+          "amount": 2,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "olive-oil",
+          "amount": null
+        },
+        {
+          "id": "black-pepper",
+          "amount": null
+        },
+        {
+          "id": "salt",
+          "amount": null
+        },
+        {
+          "id": "microwave-rice",
+          "amount": 500,
+          "unitId": "g"
+        },
+        {
+          "id": "brown-onion",
+          "amount": 1
+        },
+        {
+          "id": "coriander",
+          "amount": 15,
+          "unitId": "g"
+        },
+        {
+          "id": "red-chilli",
+          "amount": 1
+        },
+        {
+          "id": "lime",
+          "amount": 2
+        },
+        {
+          "id": "fish-sauce",
+          "amount": null,
+          "note": "to taste"
+        }
+      ],
+      "steps": [
+        "recipe:sticky-beef-mince-brothy-rice:step:0",
+        "recipe:sticky-beef-mince-brothy-rice:step:1",
+        "recipe:sticky-beef-mince-brothy-rice:step:2",
+        "recipe:sticky-beef-mince-brothy-rice:step:3",
+        "recipe:sticky-beef-mince-brothy-rice:step:4",
+        "recipe:sticky-beef-mince-brothy-rice:step:5"
+      ],
+      "url": "https://www.mob.co.uk/recipes/sticky-beef-mince-brothy-rice",
+      "image": "https://files.mob-cdn.co.uk/recipes/2026/01/STICKY-BEEF-MINCE-AND-RICE0901-1.jpg",
+      "calories": 570,
+      "protein": 34,
+      "carbs": 52,
+      "fat": 24
+    }
+  ],
+  "2027-01-05": [
+    {
+      "id": "breakfast-spicy-egg-cheese-breakfast-sandos",
+      "label": "Morning",
+      "time": "08:00",
+      "title": "Spicy Egg & Cheese Breakfast Sandos",
+      "servings": 4,
+      "cook": 65,
+      "tags": [
+        "breakfast",
+        "brunch",
+        "sandwiches",
+        "eggs",
+        "sandos",
+        "healthy",
+        "meal-prep",
+        "comfort",
+        "back-to-uni",
+        "batch-cook",
+        "batch-cooking",
+        "veggie",
+        "nut-free",
+        "pescatarian",
+        "shellfish-free",
+        "mob-co-uk"
+      ],
+      "ingredients": [
+        "230g Frozen Hash Brown",
+        "12 Egg",
+        "250g Cheddar Cheese",
+        "150g Crème Fraîche",
+        "1tsp Fine Salt",
+        "12 English Muffin",
+        "Tomato Ketchup (to serve)",
+        "4 Green Chilli",
+        "3tsp Cumin Seeds",
+        "20g Fresh Ginger",
+        "50g Fresh Mint",
+        "100g Fresh Coriander",
+        "75ml Olive Oil",
+        "2 Lemon"
+      ],
+      "ingredientsParsed": [
+        {
+          "id": "frozen-hash-brown",
+          "amount": 230,
+          "unitId": "g"
+        },
+        {
+          "id": "egg",
+          "amount": 12
+        },
+        {
+          "id": "cheddar-cheese",
+          "amount": 250,
+          "unitId": "g"
+        },
+        {
+          "id": "crme-frache",
+          "amount": 150,
+          "unitId": "g"
+        },
+        {
+          "id": "fine-salt",
+          "amount": 1,
+          "unitId": "tsp"
+        },
+        {
+          "id": "english-muffin",
+          "amount": 12
+        },
+        {
+          "id": "tomato-ketchup",
+          "amount": null,
+          "note": "to serve"
+        },
+        {
+          "id": "green-chilli",
+          "amount": 4
+        },
+        {
+          "id": "cumin-seeds",
+          "amount": 3,
+          "unitId": "tsp"
+        },
+        {
+          "id": "fresh-ginger",
+          "amount": 20,
+          "unitId": "g"
+        },
+        {
+          "id": "fresh-mint",
+          "amount": 50,
+          "unitId": "g"
+        },
+        {
+          "id": "fresh-coriander",
+          "amount": 100,
+          "unitId": "g"
+        },
+        {
+          "id": "olive-oil",
+          "amount": 75,
+          "unitId": "ml"
+        },
+        {
+          "id": "lemon",
+          "amount": 2
+        }
+      ],
+      "steps": [
+        "recipe:spicy-egg-cheese-breakfast-sandos:step:0",
+        "recipe:spicy-egg-cheese-breakfast-sandos:step:1",
+        "recipe:spicy-egg-cheese-breakfast-sandos:step:2",
+        "recipe:spicy-egg-cheese-breakfast-sandos:step:3",
+        "recipe:spicy-egg-cheese-breakfast-sandos:step:4",
+        "recipe:spicy-egg-cheese-breakfast-sandos:step:5"
+      ],
+      "url": "https://www.mob.co.uk/recipes/spicy-egg-cheese-breakfast-sandos",
+      "image": "https://files.mob-cdn.co.uk/recipes/2025/2/Egg-Sando.jpg",
+      "calories": 710,
+      "protein": 36,
+      "carbs": 62,
+      "fat": 36
+    },
+    {
+      "id": "lunch-fried-chilli-pork-and-green-beans",
+      "label": "Lunch",
+      "time": "13:00",
+      "title": "Fried Chilli Pork and Green Beans",
+      "servings": 4,
+      "cook": null,
+      "tags": [
+        "lunch",
+        "dinner",
+        "stir-fry",
+        "aldi",
+        "audit",
+        "fakeaway",
+        "speedy",
+        "dairy-free",
+        "nut-free",
+        "shellfish-free",
+        "mob-co-uk"
+      ],
+      "ingredients": [
+        "2 Red Chilli",
+        "4Clove Garlic",
+        "200g Green Bean",
+        "4 Spring Onion",
+        "500g Pork Mince",
+        "3tbsp Soy Sauce",
+        "1tbsp Cornflour",
+        "1tbsp Water",
+        "2tsp Sugar",
+        "300ml Water",
+        "250g Egg Noodle",
+        "Salt",
+        "Ground White Pepper",
+        "Vegetable Oil"
+      ],
+      "ingredientsParsed": [
+        {
+          "id": "red-chilli",
+          "amount": 2
+        },
+        {
+          "id": "clove-garlic",
+          "amount": 4
+        },
+        {
+          "id": "green-bean",
+          "amount": 200,
+          "unitId": "g"
+        },
+        {
+          "id": "spring-onion",
+          "amount": 4
+        },
+        {
+          "id": "pork-mince",
+          "amount": 500,
+          "unitId": "g"
+        },
+        {
+          "id": "soy-sauce",
+          "amount": 3,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "cornflour",
+          "amount": 1,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "water",
+          "amount": 1,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "sugar",
+          "amount": 2,
+          "unitId": "tsp"
+        },
+        {
+          "id": "water",
+          "amount": 300,
+          "unitId": "ml"
+        },
+        {
+          "id": "egg-noodle",
+          "amount": 250,
+          "unitId": "g"
+        },
+        {
+          "id": "salt",
+          "amount": null
+        },
+        {
+          "id": "ground-white-pepper",
+          "amount": null
+        },
+        {
+          "id": "vegetable-oil",
+          "amount": null
+        }
+      ],
+      "steps": [
+        "recipe:fried-chilli-pork-and-green-beans:step:0",
+        "recipe:fried-chilli-pork-and-green-beans:step:1",
+        "recipe:fried-chilli-pork-and-green-beans:step:2",
+        "recipe:fried-chilli-pork-and-green-beans:step:3",
+        "recipe:fried-chilli-pork-and-green-beans:step:4",
+        "recipe:fried-chilli-pork-and-green-beans:step:5",
+        "recipe:fried-chilli-pork-and-green-beans:step:6",
+        "recipe:fried-chilli-pork-and-green-beans:step:7"
+      ],
+      "url": "https://www.mob.co.uk/recipes/fried-chilli-pork-and-green-beans",
+      "image": "https://files.mob-cdn.co.uk/recipes/2026/01/FRIED-CHILLI-PORK-_-GREEN-BEANS.jpg",
+      "calories": 520,
+      "protein": 32,
+      "carbs": 44,
+      "fat": 24
+    },
+    {
+      "id": "dinner-firecracker-beef-rice-bowl",
+      "label": "Dinner",
+      "time": "20:00",
+      "title": "Firecracker Beef Rice Bowl",
+      "servings": 2,
+      "cook": 30,
+      "tags": [
+        "dinner",
+        "beef",
+        "mince",
+        "healthy",
+        "speedy",
+        "dairy-free",
+        "nut-free",
+        "shellfish-free",
+        "egg-free",
+        "mob-co-uk"
+      ],
+      "ingredients": [
+        "100g Sushi Rice",
+        "120ml Water",
+        "1tbsp Neutral Oil",
+        "1 Onion",
+        "2Clove Garlic",
+        "15g Fresh Ginger",
+        "225g 5% Fat Beef Mince",
+        "2tbsp Sriracha",
+        "1tbsp Honey",
+        "1tbsp Soy Sauce",
+        "1tbsp Rice Vinegar",
+        "2 Red Chilli",
+        "2 Spring Onion",
+        "80g Tenderstem Broccoli",
+        "Salt"
+      ],
+      "ingredientsParsed": [
+        {
+          "id": "sushi-rice",
+          "amount": 100,
+          "unitId": "g"
+        },
+        {
+          "id": "water",
+          "amount": 120,
+          "unitId": "ml"
+        },
+        {
+          "id": "neutral-oil",
+          "amount": 1,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "onion",
+          "amount": 1
+        },
+        {
+          "id": "clove-garlic",
+          "amount": 2
+        },
+        {
+          "id": "fresh-ginger",
+          "amount": 15,
+          "unitId": "g"
+        },
+        {
+          "id": "5-fat-beef-mince",
+          "amount": 225,
+          "unitId": "g"
+        },
+        {
+          "id": "sriracha",
+          "amount": 2,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "honey",
+          "amount": 1,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "soy-sauce",
+          "amount": 1,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "rice-vinegar",
+          "amount": 1,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "red-chilli",
+          "amount": 2
+        },
+        {
+          "id": "spring-onion",
+          "amount": 2
+        },
+        {
+          "id": "tenderstem-broccoli",
+          "amount": 80,
+          "unitId": "g"
+        },
+        {
+          "id": "salt",
+          "amount": null
+        }
+      ],
+      "steps": [
+        "recipe:firecracker-beef-rice-bowl:step:0",
+        "recipe:firecracker-beef-rice-bowl:step:1",
+        "recipe:firecracker-beef-rice-bowl:step:2",
+        "recipe:firecracker-beef-rice-bowl:step:3",
+        "recipe:firecracker-beef-rice-bowl:step:4",
+        "recipe:firecracker-beef-rice-bowl:step:5",
+        "recipe:firecracker-beef-rice-bowl:step:6",
+        "recipe:firecracker-beef-rice-bowl:step:7"
+      ],
+      "url": "https://www.mob.co.uk/recipes/firecracker-beef-rice-bowl",
+      "image": "https://files.mob-cdn.co.uk/recipes/2025/11/Firecracker-Beef-Rice-Bowl.jpg",
+      "calories": 490,
+      "protein": 36,
+      "carbs": 48,
+      "fat": 14
+    }
+  ],
+  "2027-01-06": [
+    {
+      "id": "breakfast-smoky-mushroom-maple-bagel",
+      "label": "Morning",
+      "time": "08:00",
+      "title": "Smoky Maple Mushroom Bagel",
+      "servings": 2,
+      "cook": null,
+      "tags": [
+        "breakfast",
+        "lunch",
+        "sandwiches",
+        "brunch",
+        "comfort",
+        "vegan",
+        "veggie",
+        "dairy-free",
+        "pescatarian",
+        "egg-free",
+        "mob-co-uk"
+      ],
+      "ingredients": [
+        "2tbsp Olive Oil",
+        "3tbsp Maple Syrup",
+        "2.5tbsp Apple Cider Vinegar",
+        "3tbsp Soy Sauce",
+        "2tsp Smoked Paprika",
+        "1tsp White Miso",
+        "Black Pepper",
+        "2 Bagel",
+        "4 Portobello Mushroom",
+        "1 Tomato",
+        "1 Lettuce",
+        "1tbsp Vegan Mayonnaise",
+        "1tbsp Vegan Cream Cheese"
+      ],
+      "ingredientsParsed": [
+        {
+          "id": "olive-oil",
+          "amount": 2,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "maple-syrup",
+          "amount": 3,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "apple-cider-vinegar",
+          "amount": 2.5,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "soy-sauce",
+          "amount": 3,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "smoked-paprika",
+          "amount": 2,
+          "unitId": "tsp"
+        },
+        {
+          "id": "white-miso",
+          "amount": 1,
+          "unitId": "tsp"
+        },
+        {
+          "id": "black-pepper",
+          "amount": null
+        },
+        {
+          "id": "bagel",
+          "amount": 2
+        },
+        {
+          "id": "portobello-mushroom",
+          "amount": 4
+        },
+        {
+          "id": "tomato",
+          "amount": 1
+        },
+        {
+          "id": "lettuce",
+          "amount": 1
+        },
+        {
+          "id": "vegan-mayonnaise",
+          "amount": 1,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "vegan-cream-cheese",
+          "amount": 1,
+          "unitId": "tbsp"
+        }
+      ],
+      "steps": [
+        "recipe:smoky-mushroom-maple-bagel:step:0",
+        "recipe:smoky-mushroom-maple-bagel:step:1",
+        "recipe:smoky-mushroom-maple-bagel:step:2",
+        "recipe:smoky-mushroom-maple-bagel:step:3",
+        "recipe:smoky-mushroom-maple-bagel:step:4",
+        "recipe:smoky-mushroom-maple-bagel:step:5"
+      ],
+      "url": "https://www.mob.co.uk/recipes/smoky-mushroom-maple-bagel",
+      "image": "https://files.mob-cdn.co.uk/recipes/2022/10/Smoky-Maple-Mushroom-Bagel.jpg",
+      "calories": 430,
+      "protein": 12,
+      "carbs": 66,
+      "fat": 12
+    },
+    {
+      "id": "lunch-chickpea-tahini-harissa-smoosh",
+      "label": "Lunch",
+      "time": "13:00",
+      "title": "Chickpea, Tahini & Harissa Smoosh",
+      "servings": 2,
+      "cook": 10,
+      "tags": [
+        "lunch",
+        "dinner",
+        "chickpeas",
+        "low-fat",
+        "healthy",
+        "meal-prep",
+        "speedy",
+        "under-20-minutes",
+        "wfh-lunch",
+        "actually-15-minutes",
+        "vegan",
+        "veggie",
+        "pescatarian",
+        "mob-co-uk"
+      ],
+      "ingredients": [
+        "2 Romano Pepper",
+        "50g Fresh Parsley",
+        "1x 400g Can Chickpeas",
+        "1tbsp Mayonnaise",
+        "1tsp Tahini",
+        "2tsp Harissa Paste",
+        "1.5tbsp White Wine Vinegar",
+        "1 Lemon",
+        "Salt",
+        "Black Pepper",
+        "Sesame Seeds (to serve)"
+      ],
+      "ingredientsParsed": [
+        {
+          "id": "romano-pepper",
+          "amount": 2
+        },
+        {
+          "id": "fresh-parsley",
+          "amount": 50,
+          "unitId": "g"
+        },
+        {
+          "id": "chickpeas",
+          "amount": 400,
+          "unitId": "g"
+        },
+        {
+          "id": "mayonnaise",
+          "amount": 1,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "tahini",
+          "amount": 1,
+          "unitId": "tsp"
+        },
+        {
+          "id": "harissa-paste",
+          "amount": 2,
+          "unitId": "tsp"
+        },
+        {
+          "id": "white-wine-vinegar",
+          "amount": 1.5,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "lemon",
+          "amount": 1
+        },
+        {
+          "id": "salt",
+          "amount": null
+        },
+        {
+          "id": "black-pepper",
+          "amount": null
+        },
+        {
+          "id": "sesame-seeds",
+          "amount": null,
+          "note": "to serve"
+        }
+      ],
+      "steps": [
+        "recipe:chickpea-tahini-harissa-smoosh:step:0",
+        "recipe:chickpea-tahini-harissa-smoosh:step:1",
+        "recipe:chickpea-tahini-harissa-smoosh:step:2"
+      ],
+      "url": "https://www.mob.co.uk/recipes/chickpea-tahini-harissa-smoosh",
+      "image": "https://files.mob-cdn.co.uk/recipes/2024/09/Chickpea-Tahini-Harissa-Smoosh.jpg",
+      "calories": 320,
+      "protein": 14,
+      "carbs": 34,
+      "fat": 14
+    },
+    {
+      "id": "dinner-anchovy-butter-spaghetti-recipe",
+      "label": "Dinner",
+      "time": "20:00",
+      "title": "Anchovy Butter Spaghetti",
+      "servings": 2,
+      "cook": 20,
+      "tags": [
+        "dinner",
+        "pasta",
+        "fishy-pastas",
+        "summer",
+        "under-20-minutes",
+        "nut-free",
+        "pescatarian",
+        "shellfish-free",
+        "mob-co-uk"
+      ],
+      "ingredients": [
+        "1 Egg Yolk",
+        "30g Parmesan",
+        "10g Fresh Parsley",
+        "200g Spaghetti",
+        "50g Butter",
+        "1x 50g Tin Anchovy",
+        "2 Garlic Clove",
+        "1 Lemon",
+        "Black Pepper"
+      ],
+      "ingredientsParsed": [
+        {
+          "id": "egg-yolk",
+          "amount": 1
+        },
+        {
+          "id": "parmesan",
+          "amount": 30,
+          "unitId": "g"
+        },
+        {
+          "id": "fresh-parsley",
+          "amount": 10,
+          "unitId": "g"
+        },
+        {
+          "id": "spaghetti",
+          "amount": 200,
+          "unitId": "g"
+        },
+        {
+          "id": "butter",
+          "amount": 50,
+          "unitId": "g"
+        },
+        {
+          "id": "anchovy",
+          "amount": 50,
+          "unitId": "g"
+        },
+        {
+          "id": "garlic-clove",
+          "amount": 2
+        },
+        {
+          "id": "lemon",
+          "amount": 1
+        },
+        {
+          "id": "black-pepper",
+          "amount": null
+        }
+      ],
+      "steps": [
+        "recipe:anchovy-butter-spaghetti-recipe:step:0",
+        "recipe:anchovy-butter-spaghetti-recipe:step:1",
+        "recipe:anchovy-butter-spaghetti-recipe:step:2",
+        "recipe:anchovy-butter-spaghetti-recipe:step:3",
+        "recipe:anchovy-butter-spaghetti-recipe:step:4",
+        "recipe:anchovy-butter-spaghetti-recipe:step:5"
+      ],
+      "url": "https://www.mob.co.uk/recipes/anchovy-butter-spaghetti-recipe",
+      "image": "https://files.mob-cdn.co.uk/recipes/2024/07/Anchovy-Butter-Spaghetti.jpg",
+      "calories": 670,
+      "protein": 22,
+      "carbs": 71,
+      "fat": 30
+    }
+  ],
+  "2027-01-07": [
+    {
+      "id": "breakfast-rolled-eggs-breakfast-wrap",
+      "label": "Morning",
+      "time": "08:00",
+      "title": "Rolled Eggs Breakfast Wrap",
+      "servings": 4,
+      "cook": 40,
+      "tags": [
+        "breakfast",
+        "brunch",
+        "eggs",
+        "burritos",
+        "meal-prep",
+        "batch-cook",
+        "batch-cooking",
+        "veggie",
+        "nut-free",
+        "pescatarian",
+        "shellfish-free",
+        "mob-co-uk"
+      ],
+      "ingredients": [
+        "6 Egg",
+        "1tsp Garam Masala",
+        "4 Flour Tortilla",
+        "250g Halloumi",
+        "1tsp Smoked Paprika",
+        "1tsp Ground Cumin",
+        "500g Mushroom",
+        "2 Red Onion",
+        "300g Spinach",
+        "Hot Sauce (to serve)"
+      ],
+      "ingredientsParsed": [
+        {
+          "id": "egg",
+          "amount": 6
+        },
+        {
+          "id": "garam-masala",
+          "amount": 1,
+          "unitId": "tsp"
+        },
+        {
+          "id": "flour-tortilla",
+          "amount": 4
+        },
+        {
+          "id": "halloumi",
+          "amount": 250,
+          "unitId": "g"
+        },
+        {
+          "id": "smoked-paprika",
+          "amount": 1,
+          "unitId": "tsp"
+        },
+        {
+          "id": "ground-cumin",
+          "amount": 1,
+          "unitId": "tsp"
+        },
+        {
+          "id": "mushroom",
+          "amount": 500,
+          "unitId": "g"
+        },
+        {
+          "id": "red-onion",
+          "amount": 2
+        },
+        {
+          "id": "spinach",
+          "amount": 300,
+          "unitId": "g"
+        },
+        {
+          "id": "hot-sauce",
+          "amount": null,
+          "note": "to serve"
+        }
+      ],
+      "steps": [
+        "recipe:rolled-eggs-breakfast-wrap:step:0",
+        "recipe:rolled-eggs-breakfast-wrap:step:1",
+        "recipe:rolled-eggs-breakfast-wrap:step:2",
+        "recipe:rolled-eggs-breakfast-wrap:step:3",
+        "recipe:rolled-eggs-breakfast-wrap:step:4",
+        "recipe:rolled-eggs-breakfast-wrap:step:5"
+      ],
+      "url": "https://www.mob.co.uk/recipes/rolled-eggs-breakfast-wrap",
+      "image": "https://files.mob-cdn.co.uk/recipes/2025/3/Rolled-Eggs-Breakfast-Wrap.jpg",
+      "calories": 540,
+      "protein": 34,
+      "carbs": 36,
+      "fat": 28
+    },
+    {
+      "id": "lunch-honey-harissa-carrot-couscous-with-feta-dressing",
+      "label": "Lunch",
+      "time": "13:00",
+      "title": "Honey Harissa Carrot Couscous with Feta Dressing",
+      "servings": 4,
+      "cook": 50,
+      "tags": [
+        "lunch",
+        "dinner",
+        "salads",
+        "lunch-box",
+        "lunch-meal-prep-experiment",
+        "meal-prep",
+        "spring",
+        "veggie",
+        "pescatarian",
+        "mob-co-uk"
+      ],
+      "ingredients": [
+        "500g Carrot",
+        "2tbsp Harissa Paste",
+        "2tbsp Honey",
+        "250g Couscous",
+        "300ml Boiling Water",
+        "480g Drained Cooked Chickpeas",
+        "150g Feta",
+        "0.75tsp Ground Cinnamon",
+        "1 Lemon",
+        "150g Greek Yoghurt",
+        "25g Fresh Parsley",
+        "80g Green Olive",
+        "Olive Oil",
+        "Salt",
+        "Black Pepper"
+      ],
+      "ingredientsParsed": [
+        {
+          "id": "carrot",
+          "amount": 500,
+          "unitId": "g"
+        },
+        {
+          "id": "harissa-paste",
+          "amount": 2,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "honey",
+          "amount": 2,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "couscous",
+          "amount": 250,
+          "unitId": "g"
+        },
+        {
+          "id": "boiling-water",
+          "amount": 300,
+          "unitId": "ml"
+        },
+        {
+          "id": "drained-cooked-chickpeas",
+          "amount": 480,
+          "unitId": "g"
+        },
+        {
+          "id": "feta",
+          "amount": 150,
+          "unitId": "g"
+        },
+        {
+          "id": "ground-cinnamon",
+          "amount": 0.75,
+          "unitId": "tsp"
+        },
+        {
+          "id": "lemon",
+          "amount": 1
+        },
+        {
+          "id": "greek-yoghurt",
+          "amount": 150,
+          "unitId": "g"
+        },
+        {
+          "id": "fresh-parsley",
+          "amount": 25,
+          "unitId": "g"
+        },
+        {
+          "id": "green-olive",
+          "amount": 80,
+          "unitId": "g"
+        },
+        {
+          "id": "olive-oil",
+          "amount": null
+        },
+        {
+          "id": "salt",
+          "amount": null
+        },
+        {
+          "id": "black-pepper",
+          "amount": null
+        }
+      ],
+      "steps": [
+        "recipe:honey-harissa-carrot-couscous-with-feta-dressing:step:0",
+        "recipe:honey-harissa-carrot-couscous-with-feta-dressing:step:1",
+        "recipe:honey-harissa-carrot-couscous-with-feta-dressing:step:2",
+        "recipe:honey-harissa-carrot-couscous-with-feta-dressing:step:3",
+        "recipe:honey-harissa-carrot-couscous-with-feta-dressing:step:4",
+        "recipe:honey-harissa-carrot-couscous-with-feta-dressing:step:5",
+        "recipe:honey-harissa-carrot-couscous-with-feta-dressing:step:6",
+        "recipe:honey-harissa-carrot-couscous-with-feta-dressing:step:7"
+      ],
+      "url": "https://www.mob.co.uk/recipes/honey-harissa-carrot-couscous-with-feta-dressing",
+      "image": "https://files.mob-cdn.co.uk/recipes/2025/4/Honey-Harissa-Carrot-Couscous-with-Feta-Dressing.jpg",
+      "calories": 540,
+      "protein": 22,
+      "carbs": 68,
+      "fat": 18
+    },
+    {
+      "id": "dinner-caramelised-soy-chicken-in-garlic-ginger-broth-with-rice",
+      "label": "Dinner",
+      "time": "20:00",
+      "title": "Caramelised Soy Chicken in Garlic Ginger Broth with Rice",
+      "servings": 4,
+      "cook": 35,
+      "tags": [
+        "dinner",
+        "rice",
+        "chicken",
+        "midweek",
+        "content-drop",
+        "healthy",
+        "dairy-free",
+        "nut-free",
+        "egg-free",
+        "mob-co-uk"
+      ],
+      "ingredients": [
+        "10g Fresh Ginger",
+        "10 Garlic Clove",
+        "700ml Chicken Stock",
+        "5 Spring Onion",
+        "8 Boneless Skinless Chicken Thigh",
+        "3tbsp Kecap Manis",
+        "Ground White Pepper",
+        "30ml Neutral Oil",
+        "1tbsp Sesame Oil",
+        "2tsp Toasted Sesame Seed",
+        "70ml Water",
+        "1 Cucumber",
+        "500g Cooked Rice",
+        "Sambal (to serve)"
+      ],
+      "ingredientsParsed": [
+        {
+          "id": "fresh-ginger",
+          "amount": 10,
+          "unitId": "g"
+        },
+        {
+          "id": "garlic-clove",
+          "amount": 10
+        },
+        {
+          "id": "chicken-stock",
+          "amount": 700,
+          "unitId": "ml"
+        },
+        {
+          "id": "spring-onion",
+          "amount": 5
+        },
+        {
+          "id": "boneless-skinless-chicken-thigh",
+          "amount": 8
+        },
+        {
+          "id": "kecap-manis",
+          "amount": 3,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "ground-white-pepper",
+          "amount": null
+        },
+        {
+          "id": "neutral-oil",
+          "amount": 30,
+          "unitId": "ml"
+        },
+        {
+          "id": "sesame-oil",
+          "amount": 1,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "toasted-sesame-seed",
+          "amount": 2,
+          "unitId": "tsp"
+        },
+        {
+          "id": "water",
+          "amount": 70,
+          "unitId": "ml"
+        },
+        {
+          "id": "cucumber",
+          "amount": 1
+        },
+        {
+          "id": "cooked-rice",
+          "amount": 500,
+          "unitId": "g"
+        },
+        {
+          "id": "sambal",
+          "amount": null,
+          "note": "to serve"
+        }
+      ],
+      "steps": [
+        "recipe:caramelised-soy-chicken-in-garlic-ginger-broth-with-rice:step:0",
+        "recipe:caramelised-soy-chicken-in-garlic-ginger-broth-with-rice:step:1",
+        "recipe:caramelised-soy-chicken-in-garlic-ginger-broth-with-rice:step:2",
+        "recipe:caramelised-soy-chicken-in-garlic-ginger-broth-with-rice:step:3",
+        "recipe:caramelised-soy-chicken-in-garlic-ginger-broth-with-rice:step:4",
+        "recipe:caramelised-soy-chicken-in-garlic-ginger-broth-with-rice:step:5"
+      ],
+      "url": "https://www.mob.co.uk/recipes/caramelised-soy-chicken-in-garlic-ginger-broth-with-rice",
+      "image": "https://files.mob-cdn.co.uk/recipes/2024/09/Caramelised-Soy-Chicken-in-Garlic-Ginger-Broth-with-Rice.jpg",
+      "calories": 570,
+      "protein": 44,
+      "carbs": 54,
+      "fat": 18
+    }
+  ],
+  "2027-01-08": [
+    {
+      "id": "breakfast-probiotic-bircher-muesli",
+      "label": "Morning",
+      "time": "08:00",
+      "title": "Probiotic Bircher Muesli",
+      "servings": 1,
+      "cook": 5,
+      "tags": [
+        "breakfast",
+        "brunch",
+        "healthy",
+        "veggie",
+        "pescatarian",
+        "shellfish-free",
+        "allium-free",
+        "egg-free",
+        "mob-co-uk"
+      ],
+      "ingredients": [
+        "1 Apple",
+        "100g Kefir",
+        "2tbsp Greek Yoghurt",
+        "1tsp Ground Cinnamon",
+        "50g Oats",
+        "50ml Milk",
+        "40g Mixed Seeds",
+        "25g Raisin",
+        "Mixed Nuts (to serve)",
+        "Mixed Seeds (to serve)"
+      ],
+      "ingredientsParsed": [
+        {
+          "id": "apple",
+          "amount": 1
+        },
+        {
+          "id": "kefir",
+          "amount": 100,
+          "unitId": "g"
+        },
+        {
+          "id": "greek-yoghurt",
+          "amount": 2,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "ground-cinnamon",
+          "amount": 1,
+          "unitId": "tsp"
+        },
+        {
+          "id": "oats",
+          "amount": 50,
+          "unitId": "g"
+        },
+        {
+          "id": "milk",
+          "amount": 50,
+          "unitId": "ml"
+        },
+        {
+          "id": "mixed-seeds",
+          "amount": 40,
+          "unitId": "g"
+        },
+        {
+          "id": "raisin",
+          "amount": 25,
+          "unitId": "g"
+        },
+        {
+          "id": "mixed-nuts",
+          "amount": null,
+          "note": "to serve"
+        },
+        {
+          "id": "mixed-seeds",
+          "amount": null,
+          "note": "to serve"
+        }
+      ],
+      "steps": [
+        "recipe:probiotic-bircher-muesli:step:0",
+        "recipe:probiotic-bircher-muesli:step:1",
+        "recipe:probiotic-bircher-muesli:step:2"
+      ],
+      "url": "https://www.mob.co.uk/recipes/probiotic-bircher-muesli",
+      "image": "https://files.mob-cdn.co.uk/recipes/2024/10/probitic-bircher-museli.jpg",
+      "calories": 420,
+      "protein": 14,
+      "carbs": 54,
+      "fat": 14
+    },
+    {
+      "id": "lunch-chicken-pepper-cucumber-chopped-salad",
+      "label": "Lunch",
+      "time": "13:00",
+      "title": "Chicken, Pepper & Cucumber Chopped Salad",
+      "servings": 4,
+      "cook": 35,
+      "tags": [
+        "lunch",
+        "dinner",
+        "salads",
+        "high-protein-dinners",
+        "most-cooked",
+        "chopped-salad",
+        "healthy",
+        "gluten-free",
+        "shellfish-free",
+        "allium-free",
+        "egg-free",
+        "mob-co-uk"
+      ],
+      "ingredients": [
+        "4 Chicken Breast",
+        "2tbsp Kalamata Olives",
+        "50g Basil",
+        "7 Jarred Red Pepper",
+        "15g Pistachio",
+        "2 Cucumber",
+        "4tbsp Red Wine Vinegar",
+        "4tbsp Olive Oil",
+        "Salt",
+        "Black Pepper",
+        "4tbsp Cottage Cheese"
+      ],
+      "ingredientsParsed": [
+        {
+          "id": "chicken-breast",
+          "amount": 4
+        },
+        {
+          "id": "kalamata-olives",
+          "amount": 2,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "basil",
+          "amount": 50,
+          "unitId": "g"
+        },
+        {
+          "id": "jarred-red-pepper",
+          "amount": 7
+        },
+        {
+          "id": "pistachio",
+          "amount": 15,
+          "unitId": "g"
+        },
+        {
+          "id": "cucumber",
+          "amount": 2
+        },
+        {
+          "id": "red-wine-vinegar",
+          "amount": 4,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "olive-oil",
+          "amount": 4,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "salt",
+          "amount": null
+        },
+        {
+          "id": "black-pepper",
+          "amount": null
+        },
+        {
+          "id": "cottage-cheese",
+          "amount": 4,
+          "unitId": "tbsp"
+        }
+      ],
+      "steps": [
+        "recipe:chicken-pepper-cucumber-chopped-salad:step:0",
+        "recipe:chicken-pepper-cucumber-chopped-salad:step:1",
+        "recipe:chicken-pepper-cucumber-chopped-salad:step:2"
+      ],
+      "url": "https://www.mob.co.uk/recipes/chicken-pepper-cucumber-chopped-salad",
+      "image": "https://files.mob-cdn.co.uk/recipes/2024/01/Chicken-Pepper-Cucumber-Chopped-Salad.jpg",
+      "calories": 420,
+      "protein": 46,
+      "carbs": 10,
+      "fat": 20
+    },
+    {
+      "id": "dinner-miso-butter-salmon-rice",
+      "label": "Dinner",
+      "time": "20:00",
+      "title": "Miso Butter Salmon Rice",
+      "servings": 2,
+      "cook": 30,
+      "tags": [
+        "dinner",
+        "rice",
+        "fish",
+        "salmon",
+        "content-drop",
+        "healthy",
+        "speedy",
+        "nut-free",
+        "pescatarian",
+        "shellfish-free",
+        "egg-free",
+        "mob-co-uk"
+      ],
+      "ingredients": [
+        "500g Salmon",
+        "20g White Miso",
+        "30g Butter",
+        "150g Sushi Rice",
+        "180ml Water",
+        "2 Egg",
+        "1 Cucumber",
+        "3 Spring Onion",
+        "1 Lemon",
+        "1tbsp Rice Vinegar",
+        "1tsp Sugar",
+        "1tbsp Soy Sauce",
+        "Salt"
+      ],
+      "ingredientsParsed": [
+        {
+          "id": "salmon",
+          "amount": 500,
+          "unitId": "g"
+        },
+        {
+          "id": "white-miso",
+          "amount": 20,
+          "unitId": "g"
+        },
+        {
+          "id": "butter",
+          "amount": 30,
+          "unitId": "g"
+        },
+        {
+          "id": "sushi-rice",
+          "amount": 150,
+          "unitId": "g"
+        },
+        {
+          "id": "water",
+          "amount": 180,
+          "unitId": "ml"
+        },
+        {
+          "id": "egg",
+          "amount": 2
+        },
+        {
+          "id": "cucumber",
+          "amount": 1
+        },
+        {
+          "id": "spring-onion",
+          "amount": 3
+        },
+        {
+          "id": "lemon",
+          "amount": 1
+        },
+        {
+          "id": "rice-vinegar",
+          "amount": 1,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "sugar",
+          "amount": 1,
+          "unitId": "tsp"
+        },
+        {
+          "id": "soy-sauce",
+          "amount": 1,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "salt",
+          "amount": null
+        }
+      ],
+      "steps": [
+        "recipe:miso-butter-salmon-rice:step:0",
+        "recipe:miso-butter-salmon-rice:step:1",
+        "recipe:miso-butter-salmon-rice:step:2",
+        "recipe:miso-butter-salmon-rice:step:3",
+        "recipe:miso-butter-salmon-rice:step:4",
+        "recipe:miso-butter-salmon-rice:step:5",
+        "recipe:miso-butter-salmon-rice:step:6"
+      ],
+      "url": "https://www.mob.co.uk/recipes/miso-butter-salmon-rice",
+      "image": "https://files.mob-cdn.co.uk/recipes/2025/11/Miso-Butter-Salmon-Rice-Eggs.jpg",
+      "calories": 680,
+      "protein": 50,
+      "carbs": 40,
+      "fat": 34
+    }
+  ],
+  "2027-01-09": [
+    {
+      "id": "breakfast-maple-bacon-egg-cheese-bagels",
+      "label": "Morning",
+      "time": "08:00",
+      "title": "Maple Bacon, Egg & Cheese Bagels",
+      "servings": 6,
+      "cook": 30,
+      "tags": [
+        "breakfast",
+        "brunch",
+        "sandwiches",
+        "eggs",
+        "munchies",
+        "meal-prep",
+        "comfort",
+        "mob-co-uk"
+      ],
+      "ingredients": [
+        "6 Bagel",
+        "12Rasher Streaky Bacon",
+        "3tbsp Maple Syrup",
+        "8 Egg",
+        "0.75tsp Salt",
+        "12 American Cheese",
+        "150g Cream Cheese",
+        "Olive Oil"
+      ],
+      "ingredientsParsed": [
+        {
+          "id": "bagel",
+          "amount": 6
+        },
+        {
+          "id": "rasher-streaky-bacon",
+          "amount": 12
+        },
+        {
+          "id": "maple-syrup",
+          "amount": 3,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "egg",
+          "amount": 8
+        },
+        {
+          "id": "salt",
+          "amount": 0.75,
+          "unitId": "tsp"
+        },
+        {
+          "id": "american-cheese",
+          "amount": 12
+        },
+        {
+          "id": "cream-cheese",
+          "amount": 150,
+          "unitId": "g"
+        },
+        {
+          "id": "olive-oil",
+          "amount": null
+        }
+      ],
+      "steps": [
+        "recipe:maple-bacon-egg-cheese-bagels:step:0",
+        "recipe:maple-bacon-egg-cheese-bagels:step:1",
+        "recipe:maple-bacon-egg-cheese-bagels:step:2",
+        "recipe:maple-bacon-egg-cheese-bagels:step:3",
+        "recipe:maple-bacon-egg-cheese-bagels:step:4",
+        "recipe:maple-bacon-egg-cheese-bagels:step:5"
+      ],
+      "url": "https://www.mob.co.uk/recipes/maple-bacon-egg-cheese-bagels",
+      "image": "https://files.mob-cdn.co.uk/recipes/2025/4/Maple-Bacon-Egg-Cheese-Bagels.jpg",
+      "calories": 730,
+      "protein": 36,
+      "carbs": 58,
+      "fat": 38
+    },
+    {
+      "id": "lunch-honey-zaatar-halloumi-herby-pomegranate-slaw-hummus",
+      "label": "Lunch",
+      "time": "13:00",
+      "title": "Honey Za’atar Halloumi, Herby Pomegranate Slaw & Hummus",
+      "servings": 2,
+      "cook": 25,
+      "tags": [
+        "lunch",
+        "salads",
+        "lunch-box",
+        "lunch-box-salads",
+        "lunch-meal-prep-experiment",
+        "meal-prep",
+        "summer",
+        "veggie",
+        "gluten-free",
+        "nut-free",
+        "pescatarian",
+        "shellfish-free",
+        "egg-free",
+        "mob-co-uk"
+      ],
+      "ingredients": [
+        "0.5 Sweetheart Cabbage",
+        "0.5 Red Onion",
+        "15g Fresh Dill",
+        "2tbsp Pomegranate Molasses",
+        "0.5 Lemon",
+        "2tbsp Extra Virgin Olive Oil",
+        "225g Halloumi",
+        "2tbsp Honey",
+        "1tbsp Za’atar",
+        "200g Hummus",
+        "Salt",
+        "Black Pepper"
+      ],
+      "ingredientsParsed": [
+        {
+          "id": "sweetheart-cabbage",
+          "amount": 0.5
+        },
+        {
+          "id": "red-onion",
+          "amount": 0.5
+        },
+        {
+          "id": "fresh-dill",
+          "amount": 15,
+          "unitId": "g"
+        },
+        {
+          "id": "pomegranate-molasses",
+          "amount": 2,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "lemon",
+          "amount": 0.5
+        },
+        {
+          "id": "extra-virgin-olive-oil",
+          "amount": 2,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "halloumi",
+          "amount": 225,
+          "unitId": "g"
+        },
+        {
+          "id": "honey",
+          "amount": 2,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "zaatar",
+          "amount": 1,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "hummus",
+          "amount": 200,
+          "unitId": "g"
+        },
+        {
+          "id": "salt",
+          "amount": null
+        },
+        {
+          "id": "black-pepper",
+          "amount": null
+        }
+      ],
+      "steps": [
+        "recipe:honey-zaatar-halloumi-herby-pomegranate-slaw-hummus:step:0",
+        "recipe:honey-zaatar-halloumi-herby-pomegranate-slaw-hummus:step:1",
+        "recipe:honey-zaatar-halloumi-herby-pomegranate-slaw-hummus:step:2",
+        "recipe:honey-zaatar-halloumi-herby-pomegranate-slaw-hummus:step:3"
+      ],
+      "url": "https://www.mob.co.uk/recipes/honey-zaatar-halloumi-herby-pomegranate-slaw-hummus",
+      "image": "https://files.mob-cdn.co.uk/recipes/2025/9/Honey-Za%E2%80%99atar-Halloumi-Herby-Pomegranate-Slaw-Hummus.jpg",
+      "calories": 680,
+      "protein": 26,
+      "carbs": 34,
+      "fat": 46
+    },
+    {
+      "id": "dinner-curried-coconut-chicken-rice",
+      "label": "Dinner",
+      "time": "20:00",
+      "title": "Curried Coconut Chicken & Rice",
+      "servings": 4,
+      "cook": 30,
+      "tags": [
+        "dinner",
+        "chicken",
+        "high-protein-dinners",
+        "most-cooked",
+        "midweek",
+        "content-drop",
+        "healthy",
+        "under-30-minutes",
+        "mob-classic",
+        "mob-co-uk"
+      ],
+      "ingredients": [
+        "8 Skinless Chicken Thigh",
+        "1 Garlic Clove",
+        "4tbsp Oyster Sauce",
+        "10g Fresh Coriander",
+        "400ml Coconut Milk",
+        "2tbsp Thai Yellow Curry Paste",
+        "300ml Water",
+        "2 Lime",
+        "0.5tsp Sugar",
+        "Olive Oil",
+        "Salt",
+        "Black Pepper",
+        "500g Cooked Rice",
+        "25g Crispy Fried Onion",
+        "Chilli Oil"
+      ],
+      "ingredientsParsed": [
+        {
+          "id": "skinless-chicken-thigh",
+          "amount": 8
+        },
+        {
+          "id": "garlic-clove",
+          "amount": 1
+        },
+        {
+          "id": "oyster-sauce",
+          "amount": 4,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "fresh-coriander",
+          "amount": 10,
+          "unitId": "g"
+        },
+        {
+          "id": "coconut-milk",
+          "amount": 400,
+          "unitId": "ml"
+        },
+        {
+          "id": "thai-yellow-curry-paste",
+          "amount": 2,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "water",
+          "amount": 300,
+          "unitId": "ml"
+        },
+        {
+          "id": "lime",
+          "amount": 2
+        },
+        {
+          "id": "sugar",
+          "amount": 0.5,
+          "unitId": "tsp"
+        },
+        {
+          "id": "olive-oil",
+          "amount": null
+        },
+        {
+          "id": "salt",
+          "amount": null
+        },
+        {
+          "id": "black-pepper",
+          "amount": null
+        },
+        {
+          "id": "cooked-rice",
+          "amount": 500,
+          "unitId": "g"
+        },
+        {
+          "id": "crispy-fried-onion",
+          "amount": 25,
+          "unitId": "g"
+        },
+        {
+          "id": "chilli-oil",
+          "amount": null
+        }
+      ],
+      "steps": [
+        "recipe:curried-coconut-chicken-rice:step:0",
+        "recipe:curried-coconut-chicken-rice:step:1",
+        "recipe:curried-coconut-chicken-rice:step:2",
+        "recipe:curried-coconut-chicken-rice:step:3"
+      ],
+      "url": "https://www.mob.co.uk/recipes/curried-coconut-chicken-rice",
+      "image": "https://files.mob-cdn.co.uk/recipes/2024/03/Curried-Coconut-Chicken-Rice.jpg",
+      "calories": 620,
+      "protein": 44,
+      "carbs": 58,
+      "fat": 22
+    }
+  ],
+  "2027-01-10": [
+    {
+      "id": "breakfast-carrot-cake-bircher-muesli",
+      "label": "Morning",
+      "time": "08:00",
+      "title": "Carrot Cake Bircher Muesli",
+      "servings": 7,
+      "cook": 20,
+      "tags": [
+        "breakfast",
+        "brunch",
+        "porridge",
+        "meal-prep",
+        "veggie",
+        "pescatarian",
+        "mob-co-uk"
+      ],
+      "ingredients": [
+        "50g Chia Seed",
+        "70g Walnut",
+        "70g Pecans",
+        "250g Rolled Oat",
+        "50g Hemp Seeds",
+        "1 Orange",
+        "250g Carrot",
+        "0.5tsp Orange Zest",
+        "Honey (to serve)",
+        "700ml Water",
+        "350g Greek Yoghurt",
+        "100g Mixed Seeds",
+        "2tbsp Sesame Seeds",
+        "2tbsp Honey",
+        "0.25tsp Mixed Spice",
+        "250g Greek Yoghurt"
+      ],
+      "ingredientsParsed": [
+        {
+          "id": "chia-seed",
+          "amount": 50,
+          "unitId": "g"
+        },
+        {
+          "id": "walnut",
+          "amount": 70,
+          "unitId": "g"
+        },
+        {
+          "id": "pecans",
+          "amount": 70,
+          "unitId": "g"
+        },
+        {
+          "id": "rolled-oat",
+          "amount": 250,
+          "unitId": "g"
+        },
+        {
+          "id": "hemp-seeds",
+          "amount": 50,
+          "unitId": "g"
+        },
+        {
+          "id": "orange",
+          "amount": 1
+        },
+        {
+          "id": "carrot",
+          "amount": 250,
+          "unitId": "g"
+        },
+        {
+          "id": "orange-zest",
+          "amount": 0.5,
+          "unitId": "tsp"
+        },
+        {
+          "id": "honey",
+          "amount": null,
+          "note": "to serve"
+        },
+        {
+          "id": "water",
+          "amount": 700,
+          "unitId": "ml"
+        },
+        {
+          "id": "greek-yoghurt",
+          "amount": 350,
+          "unitId": "g"
+        },
+        {
+          "id": "mixed-seeds",
+          "amount": 100,
+          "unitId": "g"
+        },
+        {
+          "id": "sesame-seeds",
+          "amount": 2,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "honey",
+          "amount": 2,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "mixed-spice",
+          "amount": 0.25,
+          "unitId": "tsp"
+        },
+        {
+          "id": "greek-yoghurt",
+          "amount": 250,
+          "unitId": "g"
+        }
+      ],
+      "steps": [
+        "recipe:carrot-cake-bircher-muesli:step:0",
+        "recipe:carrot-cake-bircher-muesli:step:1",
+        "recipe:carrot-cake-bircher-muesli:step:2",
+        "recipe:carrot-cake-bircher-muesli:step:3",
+        "recipe:carrot-cake-bircher-muesli:step:4"
+      ],
+      "url": "https://www.mob.co.uk/recipes/carrot-cake-bircher-muesli",
+      "image": "https://files.mob-cdn.co.uk/recipes/2025/3/Carrot-Cake-Bircher-Muesli.jpg",
+      "calories": 490,
+      "protein": 18,
+      "carbs": 38,
+      "fat": 28
+    },
+    {
+      "id": "lunch-sweet-sticky-chicken-with-broccoli-rice",
+      "label": "Lunch",
+      "time": "13:00",
+      "title": "Sweet & Sticky Chicken with Broccoli Rice",
+      "servings": 2,
+      "cook": 30,
+      "tags": [
+        "lunch",
+        "dinner",
+        "chicken",
+        "lunch-box",
+        "meal-prep-experiment",
+        "meal-prep",
+        "nut-free",
+        "egg-free",
+        "mob-co-uk"
+      ],
+      "ingredients": [
+        "200g Tenderstem Broccoli",
+        "2 Garlic Clove",
+        "160g Jasmine Rice",
+        "190ml Water",
+        "10g Butter",
+        "400g Boneless Skinless Chicken Thigh",
+        "2tbsp Oyster Sauce",
+        "1tbsp Soy Sauce",
+        "1tbsp Rice Vinegar",
+        "1tbsp Sriracha",
+        "1tsp Honey",
+        "2 Spring Onion",
+        "Sesame Seeds (to serve)",
+        "1 Lemon Wedge",
+        "Olive Oil",
+        "Salt"
+      ],
+      "ingredientsParsed": [
+        {
+          "id": "tenderstem-broccoli",
+          "amount": 200,
+          "unitId": "g"
+        },
+        {
+          "id": "garlic-clove",
+          "amount": 2
+        },
+        {
+          "id": "jasmine-rice",
+          "amount": 160,
+          "unitId": "g"
+        },
+        {
+          "id": "water",
+          "amount": 190,
+          "unitId": "ml"
+        },
+        {
+          "id": "butter",
+          "amount": 10,
+          "unitId": "g"
+        },
+        {
+          "id": "boneless-skinless-chicken-thigh",
+          "amount": 400,
+          "unitId": "g"
+        },
+        {
+          "id": "oyster-sauce",
+          "amount": 2,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "soy-sauce",
+          "amount": 1,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "rice-vinegar",
+          "amount": 1,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "sriracha",
+          "amount": 1,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "honey",
+          "amount": 1,
+          "unitId": "tsp"
+        },
+        {
+          "id": "spring-onion",
+          "amount": 2
+        },
+        {
+          "id": "sesame-seeds",
+          "amount": null,
+          "note": "to serve"
+        },
+        {
+          "id": "lemon-wedge",
+          "amount": 1
+        },
+        {
+          "id": "olive-oil",
+          "amount": null
+        },
+        {
+          "id": "salt",
+          "amount": null
+        }
+      ],
+      "steps": [
+        "recipe:sweet-sticky-chicken-with-broccoli-rice:step:0",
+        "recipe:sweet-sticky-chicken-with-broccoli-rice:step:1",
+        "recipe:sweet-sticky-chicken-with-broccoli-rice:step:2",
+        "recipe:sweet-sticky-chicken-with-broccoli-rice:step:3",
+        "recipe:sweet-sticky-chicken-with-broccoli-rice:step:4",
+        "recipe:sweet-sticky-chicken-with-broccoli-rice:step:5",
+        "recipe:sweet-sticky-chicken-with-broccoli-rice:step:6"
+      ],
+      "url": "https://www.mob.co.uk/recipes/sweet-sticky-chicken-with-broccoli-rice",
+      "image": "https://files.mob-cdn.co.uk/recipes/2025/9/Sweet-Sticky-Chicken-with-Broccoli-Rice.jpg",
+      "calories": 750,
+      "protein": 48,
+      "carbs": 82,
+      "fat": 23
+    },
+    {
+      "id": "dinner-honey-gochujang-chicken-rigatoni",
+      "label": "Dinner",
+      "time": "20:00",
+      "title": "Honey Gochujang Chicken Rigatoni",
+      "servings": 4,
+      "cook": 35,
+      "tags": [
+        "dinner",
+        "pasta",
+        "chicken",
+        "protein-pastas",
+        "back-to-uni",
+        "nut-free",
+        "shellfish-free",
+        "mob-co-uk"
+      ],
+      "ingredients": [
+        "4 Chicken Breast",
+        "40g Butter",
+        "300g Rigatoni",
+        "2tbsp Gochujang",
+        "3tbsp Tomato Purée",
+        "220ml Single Cream",
+        "2tbsp Honey",
+        "2 Lime",
+        "10g Fresh Chive",
+        "40g Parmesan",
+        "Olive Oil",
+        "Salt",
+        "Black Pepper"
+      ],
+      "ingredientsParsed": [
+        {
+          "id": "chicken-breast",
+          "amount": 4
+        },
+        {
+          "id": "butter",
+          "amount": 40,
+          "unitId": "g"
+        },
+        {
+          "id": "rigatoni",
+          "amount": 300,
+          "unitId": "g"
+        },
+        {
+          "id": "gochujang",
+          "amount": 2,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "tomato-pure",
+          "amount": 3,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "single-cream",
+          "amount": 220,
+          "unitId": "ml"
+        },
+        {
+          "id": "honey",
+          "amount": 2,
+          "unitId": "tbsp"
+        },
+        {
+          "id": "lime",
+          "amount": 2
+        },
+        {
+          "id": "fresh-chive",
+          "amount": 10,
+          "unitId": "g"
+        },
+        {
+          "id": "parmesan",
+          "amount": 40,
+          "unitId": "g"
+        },
+        {
+          "id": "olive-oil",
+          "amount": null
+        },
+        {
+          "id": "salt",
+          "amount": null
+        },
+        {
+          "id": "black-pepper",
+          "amount": null
+        }
+      ],
+      "steps": [
+        "recipe:honey-gochujang-chicken-rigatoni:step:0",
+        "recipe:honey-gochujang-chicken-rigatoni:step:1",
+        "recipe:honey-gochujang-chicken-rigatoni:step:2",
+        "recipe:honey-gochujang-chicken-rigatoni:step:3",
+        "recipe:honey-gochujang-chicken-rigatoni:step:4",
+        "recipe:honey-gochujang-chicken-rigatoni:step:5",
+        "recipe:honey-gochujang-chicken-rigatoni:step:6"
+      ],
+      "url": "https://www.mob.co.uk/recipes/honey-gochujang-chicken-rigatoni",
+      "image": "https://files.mob-cdn.co.uk/recipes/2026/01/Honey-Gochujang-Chicken-Rigatoni.jpg",
+      "calories": 670,
+      "protein": 44,
+      "carbs": 62,
+      "fat": 28
     }
   ]
 }
